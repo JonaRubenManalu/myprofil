@@ -8,6 +8,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Montserrat:wght@600;700&amp;display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 <script id="tailwind-config">
         tailwind.config = {
             darkMode: "class",
@@ -292,118 +294,159 @@
 </div>
 </section>
 <!-- Projects -->
-<section class="space-y-12" id="projects">
-<h2 class="font-headline-section text-headline-section text-primary section-marker inline-block px-4 py-2 mb-4 text-center w-full">Proyek</h2>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-<!-- Project 1 -->
-<div class="glass-panel p-6 rounded-2xl flex flex-col gap-3 hover:shadow-lg transition-shadow duration-300">
-<div class="flex items-start justify-between gap-3">
-<h3 class="font-headline-card text-headline-card text-text-primary">Website Profil Padukuhan Kalijoho</h3>
-<span class="font-metadata text-metadata text-text-secondary whitespace-nowrap">Jul 2026</span>
+<div class="glass-panel rounded-3xl overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition-all duration-300">
+
+    <!-- Thumbnail -->
+    <img src="Kalijoho.png"
+         alt="Website Profil Padukuhan Kalijoho"
+         class="w-full h-56 object-cover">
+
+    <div class="p-6">
+
+        <div class="flex justify-between items-center mb-3">
+
+            <h3 class="text-xl font-bold text-text-primary">
+                Website Profil Padukuhan Kalijoho
+            </h3>
+
+            <span class="px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-semibold">
+                Jul 2026
+            </span>
+
+        </div>
+
+        <p class="text-text-secondary leading-relaxed mb-5">
+            Website profil desa yang dikembangkan selama program KKN menggunakan
+            HTML dan CSS dengan desain responsif.
+        </p>
+
+        <!-- Tech -->
+        <div class="flex flex-wrap gap-2 mb-6">
+
+            <span class="px-3 py-1 rounded-full bg-orange-100 text-orange-700 text-sm">HTML</span>
+
+            <span class="px-3 py-1 rounded-full bg-blue-100 text-blue-700 text-sm">CSS</span>
+
+        </div>
+
+        <!-- Button -->
+        <div class="flex gap-3">
+
+            <a href="LINK_DEMO"
+               target="_blank"
+               class="flex-1 text-center bg-primary text-white py-2 rounded-xl hover:bg-primary/90 transition">
+
+                <i class="fa-solid fa-globe mr-2"></i>
+                Live Demo
+
+            </a>
+
+            <a href="LINK_GITHUB"
+               target="_blank"
+               class="flex-1 text-center border border-primary text-primary py-2 rounded-xl hover:bg-primary hover:text-white transition">
+
+                <i class="fa-brands fa-github mr-2"></i>
+                GitHub
+
+            </a>
+
+        </div>
+
+    </div>
+
 </div>
-<p class="font-body-sm text-body-sm text-text-secondary">Website profil desa untuk Padukuhan Kalijoho, Argosari, Sedayu, dibangun sebagai bagian dari program KKN menggunakan HTML dan CSS murni (tanpa JavaScript), menampilkan profil wilayah dan program unggulan seperti hidroponik, KWT, gamelan, dan gotong royong dengan desain responsif.</p>
-<div class="flex flex-wrap gap-2 mt-auto pt-2">
-<span class="px-3 py-1 bg-surface-container-highest text-primary rounded-full font-metadata text-metadata">HTML</span>
-<span class="px-3 py-1 bg-surface-container-highest text-primary rounded-full font-metadata text-metadata">CSS</span>
-</div>
-</div>
-<!-- Project 2 -->
-<div class="glass-panel p-6 rounded-2xl flex flex-col gap-3 hover:shadow-lg transition-shadow duration-300">
-<div class="flex items-start justify-between gap-3">
-<h3 class="font-headline-card text-headline-card text-text-primary">Platform Donasi (PeduliSesama)</h3>
-<span class="font-metadata text-metadata text-text-secondary whitespace-nowrap">Mei - Jun 2026</span>
-</div>
-<p class="font-body-sm text-body-sm text-text-secondary">Aplikasi web donasi berbasis PHP dan MySQL mencakup manajemen kampanye donasi, verifikasi bukti pembayaran, riwayat donasi, serta autentikasi pengguna, dengan struktur database relasional dan antarmuka responsif.</p>
-<div class="flex flex-wrap gap-2 mt-auto pt-2">
-<span class="px-3 py-1 bg-surface-container-highest text-primary rounded-full font-metadata text-metadata">PHP</span>
-<span class="px-3 py-1 bg-surface-container-highest text-primary rounded-full font-metadata text-metadata">MySQL</span>
-</div>
-</div>
-<!-- Project 3 -->
-<div class="glass-panel p-6 rounded-2xl flex flex-col gap-3 hover:shadow-lg transition-shadow duration-300">
-<div class="flex items-start justify-between gap-3">
-<h3 class="font-headline-card text-headline-card text-text-primary">Aplikasi Manajemen Transkrip Nilai Pribadi</h3>
-<span class="font-metadata text-metadata text-text-secondary whitespace-nowrap">Mei - Jun 2026</span>
-</div>
-<p class="font-body-sm text-body-sm text-text-secondary">Aplikasi desktop manajemen transkrip nilai mahasiswa dengan perhitungan otomatis IPS &amp; IPK, visualisasi tren nilai, manajemen mata kuliah (CRUD), autentikasi dengan enkripsi password SHA-256, dan penyimpanan lokal SQLite.</p>
-<div class="flex flex-wrap gap-2 mt-auto pt-2">
-<span class="px-3 py-1 bg-surface-container-highest text-primary rounded-full font-metadata text-metadata">Java</span>
-<span class="px-3 py-1 bg-surface-container-highest text-primary rounded-full font-metadata text-metadata">JavaFX</span>
-<span class="px-3 py-1 bg-surface-container-highest text-primary rounded-full font-metadata text-metadata">SQLite</span>
-</div>
-</div>
-<!-- Project 4 -->
-<div class="glass-panel p-6 rounded-2xl flex flex-col gap-3 hover:shadow-lg transition-shadow duration-300">
-<div class="flex items-start justify-between gap-3">
-<h3 class="font-headline-card text-headline-card text-text-primary">WashEasy Bot</h3>
-<span class="font-metadata text-metadata text-text-secondary whitespace-nowrap">Apr - Jun 2026</span>
-</div>
-<p class="font-body-sm text-body-sm text-text-secondary">Aplikasi desktop chatbot untuk UMKM laundry dengan fitur pemesanan layanan berbasis keyword matching serta dashboard admin CRUD. Data disimpan dengan SQLite melalui JDBC, mencakup autentikasi, riwayat pesanan, dan log percakapan.</p>
-<div class="flex flex-wrap gap-2 mt-auto pt-2">
-<span class="px-3 py-1 bg-surface-container-highest text-primary rounded-full font-metadata text-metadata">Java</span>
-<span class="px-3 py-1 bg-surface-container-highest text-primary rounded-full font-metadata text-metadata">JavaFX</span>
-<span class="px-3 py-1 bg-surface-container-highest text-primary rounded-full font-metadata text-metadata">SQLite</span>
-</div>
-</div>
-<!-- Project 5 -->
-<div class="glass-panel p-6 rounded-2xl flex flex-col gap-3 hover:shadow-lg transition-shadow duration-300">
-<div class="flex items-start justify-between gap-3">
-<h3 class="font-headline-card text-headline-card text-text-primary">Movie Recommender App</h3>
-<span class="font-metadata text-metadata text-text-secondary whitespace-nowrap">Nov - Des 2025</span>
-</div>
-<p class="font-body-sm text-body-sm text-text-secondary">Aplikasi pencarian &amp; rekomendasi film berbasis Streamlit yang terintegrasi dengan API eksternal dan Google Gemini AI untuk rekomendasi serta sinopsis otomatis, dilengkapi import/export data, riwayat pencarian, favorit, dan visualisasi Plotly.</p>
-<div class="flex flex-wrap gap-2 mt-auto pt-2">
-<span class="px-3 py-1 bg-surface-container-highest text-primary rounded-full font-metadata text-metadata">Python</span>
-<span class="px-3 py-1 bg-surface-container-highest text-primary rounded-full font-metadata text-metadata">Streamlit</span>
-<span class="px-3 py-1 bg-surface-container-highest text-primary rounded-full font-metadata text-metadata">Gemini AI</span>
-</div>
-</div>
-<!-- Project 6 -->
-<div class="glass-panel p-6 rounded-2xl flex flex-col gap-3 hover:shadow-lg transition-shadow duration-300">
-<div class="flex items-start justify-between gap-3">
-<h3 class="font-headline-card text-headline-card text-text-primary">IoT - Integrated Smart Vehicle System</h3>
-<span class="font-metadata text-metadata text-text-secondary whitespace-nowrap">Nov - Des 2025</span>
-</div>
-<p class="font-body-sm text-body-sm text-text-secondary">Prototipe mobil mini pintar berbasis IoT dengan sensor ultrasonik HC-SR04 untuk deteksi jarak real-time, motor dinamo DC untuk pergerakan otomatis, dan indikator LED, seluruhnya dipantau melalui backend MQTT (Node-RED).</p>
-<div class="flex flex-wrap gap-2 mt-auto pt-2">
-<span class="px-3 py-1 bg-surface-container-highest text-primary rounded-full font-metadata text-metadata">IoT</span>
-<span class="px-3 py-1 bg-surface-container-highest text-primary rounded-full font-metadata text-metadata">MQTT</span>
-<span class="px-3 py-1 bg-surface-container-highest text-primary rounded-full font-metadata text-metadata">Node-RED</span>
-</div>
-</div>
-<!-- Project 7 -->
-<div class="glass-panel p-6 rounded-2xl flex flex-col gap-3 hover:shadow-lg transition-shadow duration-300 md:col-span-2">
-<div class="flex items-start justify-between gap-3">
-<h3 class="font-headline-card text-headline-card text-text-primary">My Laundry - Mobile App Design</h3>
-<span class="font-metadata text-metadata text-text-secondary whitespace-nowrap">Nov - Des 2023</span>
-</div>
-<p class="font-body-sm text-body-sm text-text-secondary">Prototipe antarmuka aplikasi seluler menggunakan Figma dengan pendekatan desain minimalis dan modern, berfokus pada kemudahan navigasi, konsistensi warna, dan keterbacaan informasi, mencakup perancangan user flow utama dari beranda hingga fitur inti.</p>
-<div class="flex flex-wrap gap-2 mt-auto pt-2">
-<span class="px-3 py-1 bg-surface-container-highest text-primary rounded-full font-metadata text-metadata">Figma</span>
-<span class="px-3 py-1 bg-surface-container-highest text-primary rounded-full font-metadata text-metadata">UI/UX</span>
-</div>
-</div>
-</div>
-</section>
 <!-- Organization Experience -->
-<section class="space-y-12" id="organization">
-<h2 class="font-headline-section text-headline-section text-primary section-marker inline-block px-4 py-2 mb-4 text-center w-full">Pengalaman Organisasi</h2>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-<div class="glass-panel p-6 rounded-2xl">
-<div class="flex items-start justify-between gap-3 mb-2">
-<h3 class="font-headline-card text-headline-card text-text-primary">Badan Eksekutif Mahasiswa FTI</h3>
-<span class="font-metadata text-metadata text-text-secondary whitespace-nowrap">Jan 2025 - Jan 2026</span>
-</div>
-<p class="font-body-sm text-body-sm text-text-secondary">Departemen Pengembangan Sumber Daya Mahasiswa</p>
-</div>
-<div class="glass-panel p-6 rounded-2xl">
-<div class="flex items-start justify-between gap-3 mb-2">
-<h3 class="font-headline-card text-headline-card text-text-primary">Badan Perwakilan Mahasiswa FTI</h3>
-<span class="font-metadata text-metadata text-text-secondary whitespace-nowrap">Jan 2026 - Present</span>
-</div>
-<p class="font-body-sm text-body-sm text-text-secondary">Divisi Keorganisasian</p>
-</div>
-</div>
+<section id="organization" class="space-y-12">
+    <div class="text-center">
+        <h2 class="font-headline-section text-headline-section text-primary section-marker inline-block px-6 py-2">
+            Pengalaman Organisasi
+        </h2>
+        <p class="mt-3 text-text-secondary">
+            Pengalaman kepemimpinan, kolaborasi, dan pengembangan organisasi selama perkuliahan.
+        </p>
+    </div>
+
+    <div class="relative max-w-4xl mx-auto">
+
+        <!-- Garis Timeline -->
+        <div class="absolute left-5 top-0 h-full w-1 bg-gradient-to-b from-primary to-cyan-400 rounded-full"></div>
+
+        <!-- BEM -->
+        <div class="relative pl-16 mb-10">
+
+            <div class="absolute left-0 w-10 h-10 rounded-full bg-primary text-white flex items-center justify-center shadow-lg">
+                <i class="fas fa-users"></i>
+            </div>
+
+            <div class="glass-panel p-6 rounded-3xl hover:shadow-2xl hover:-translate-y-1 transition duration-300">
+
+                <div class="flex flex-col md:flex-row md:justify-between md:items-center gap-3">
+
+                    <div>
+                        <h3 class="text-2xl font-bold text-text-primary">
+                            Badan Eksekutif Mahasiswa FTI
+                        </h3>
+
+                        <p class="text-primary font-semibold mt-1">
+                            Departemen Pengembangan Sumber Daya Mahasiswa
+                        </p>
+                    </div>
+
+                    <span class="px-4 py-2 rounded-full bg-blue-100 text-blue-700 font-semibold text-sm">
+                        Jan 2025 – Jan 2026
+                    </span>
+
+                </div>
+
+                <p class="mt-5 text-text-secondary leading-relaxed">
+                    Berkontribusi dalam pengembangan mahasiswa melalui berbagai program kerja,
+                    koordinasi kegiatan kemahasiswaan, serta membangun kolaborasi antaranggota
+                    untuk meningkatkan kualitas sumber daya mahasiswa Fakultas Teknologi Informasi.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- BPM -->
+        <div class="relative pl-16">
+
+            <div class="absolute left-0 w-10 h-10 rounded-full bg-emerald-500 text-white flex items-center justify-center shadow-lg">
+                <i class="fas fa-award"></i>
+            </div>
+
+            <div class="glass-panel p-6 rounded-3xl hover:shadow-2xl hover:-translate-y-1 transition duration-300">
+
+                <div class="flex flex-col md:flex-row md:justify-between md:items-center gap-3">
+
+                    <div>
+                        <h3 class="text-2xl font-bold text-text-primary">
+                            Badan Perwakilan Mahasiswa FTI
+                        </h3>
+
+                        <p class="text-emerald-500 font-semibold mt-1">
+                            Divisi Keorganisasian
+                        </p>
+                    </div>
+
+                    <span class="px-4 py-2 rounded-full bg-emerald-100 text-emerald-700 font-semibold text-sm">
+                        Jan 2026 – Sekarang
+                    </span>
+
+                </div>
+
+                <p class="mt-5 text-text-secondary leading-relaxed">
+                    Berperan dalam pengawasan organisasi, evaluasi program kerja,
+                    serta mendukung tata kelola organisasi mahasiswa agar berjalan
+                    secara efektif, transparan, dan berorientasi pada peningkatan kualitas organisasi.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
 </section>
 <!-- Skills & Certifications Bento Grid -->
 <section class="space-y-12" id="skills">
@@ -525,35 +568,224 @@
 </div>
 <!-- Soft Skills -->
 <div class="glass-panel p-8 rounded-3xl bg-secondary-container/30">
-<h3 class="font-headline-card text-headline-card text-text-primary mb-4">Professional</h3>
-<ul class="space-y-3 font-body-sm text-body-sm text-text-secondary">
-<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[18px]">check_circle</span> Time Management</li>
-<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[18px]">check_circle</span> Problem Solving</li>
-<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[18px]">check_circle</span> Teamwork</li>
-<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[18px]">check_circle</span> Adaptability</li>
-</ul>
+    
+    <h3 class="font-headline-card text-headline-card text-text-primary mb-8">
+        Professional Skills
+    </h3>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+
+        <!-- Time Management -->
+        <div class="flex items-start gap-4 p-4 rounded-2xl bg-surface border border-border-subtle hover:border-primary hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+
+            <div class="w-12 h-12 rounded-xl bg-blue-100 flex items-center justify-center">
+                <i class="fa-solid fa-clock text-blue-600 text-xl"></i>
+            </div>
+
+            <div>
+                <h4 class="font-semibold text-text-primary">
+                    Time Management
+                </h4>
+                <p class="text-sm text-text-secondary mt-1">
+                    Able to organize tasks efficiently and consistently meet project deadlines.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- Problem Solving -->
+        <div class="flex items-start gap-4 p-4 rounded-2xl bg-surface border border-border-subtle hover:border-primary hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+
+            <div class="w-12 h-12 rounded-xl bg-yellow-100 flex items-center justify-center">
+                <i class="fa-solid fa-lightbulb text-yellow-500 text-xl"></i>
+            </div>
+
+            <div>
+                <h4 class="font-semibold text-text-primary">
+                    Problem Solving
+                </h4>
+                <p class="text-sm text-text-secondary mt-1">
+                    Analyze challenges and develop effective, practical solutions.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- Teamwork -->
+        <div class="flex items-start gap-4 p-4 rounded-2xl bg-surface border border-border-subtle hover:border-primary hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+
+            <div class="w-12 h-12 rounded-xl bg-green-100 flex items-center justify-center">
+                <i class="fa-solid fa-users text-green-600 text-xl"></i>
+            </div>
+
+            <div>
+                <h4 class="font-semibold text-text-primary">
+                    Teamwork
+                </h4>
+                <p class="text-sm text-text-secondary mt-1">
+                    Work collaboratively with multidisciplinary teams to achieve common goals.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- Adaptability -->
+        <div class="flex items-start gap-4 p-4 rounded-2xl bg-surface border border-border-subtle hover:border-primary hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+
+            <div class="w-12 h-12 rounded-xl bg-purple-100 flex items-center justify-center">
+                <i class="fa-solid fa-arrows-rotate text-purple-600 text-xl"></i>
+            </div>
+
+            <div>
+                <h4 class="font-semibold text-text-primary">
+                    Adaptability
+                </h4>
+                <p class="text-sm text-text-secondary mt-1">
+                    Quick to learn new technologies and adapt to dynamic work environments.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
 </div>
 <!-- Certifications -->
-<div class="md:col-span-3 glass-panel p-8 rounded-3xl border-t-4 border-primary">
-<h3 class="font-headline-card text-headline-card text-text-primary mb-6">Certifications</h3>
-<div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
-<a class="p-4 bg-surface rounded-xl border border-border-subtle flex flex-col items-center text-center gap-2 hover:border-primary hover:shadow-md transition-all" href="https://www.credly.com/badges/ca12833c-bb35-4092-ae5d-74c9879d9e71/public_url" rel="noopener noreferrer" target="_blank">
-<span class="material-symbols-outlined text-3xl text-primary">cloud</span>
-<span class="font-metadata text-metadata font-bold">AWS Academy Graduate - Cloud Architecting</span>
-</a>
-<a class="p-4 bg-surface rounded-xl border border-border-subtle flex flex-col items-center text-center gap-2 hover:border-primary hover:shadow-md transition-all" href="https://www.credly.com/badges/4b707580-a669-4f65-b915-b4e3867719f7/public_url" rel="noopener noreferrer" target="_blank">
-<span class="material-symbols-outlined text-3xl text-primary">security</span>
-<span class="font-metadata text-metadata font-bold">CyberOps Associate</span>
-</a>
-<a class="p-4 bg-surface rounded-xl border border-border-subtle flex flex-col items-center text-center gap-2 hover:border-primary hover:shadow-md transition-all" href="https://www.credly.com/badges/30ed0432-77e1-430e-88d1-e49aa206d136/public_url" rel="noopener noreferrer" target="_blank">
-<span class="material-symbols-outlined text-3xl text-primary">gpp_good</span>
-<span class="font-metadata text-metadata font-bold">Network Defense</span>
-</a>
-</div>
-</div>
-</div>
+<section id="certifications" class="space-y-12">
+
+    <div class="text-center">
+        <h2 class="font-headline-section text-headline-section text-primary section-marker inline-block px-6 py-2">
+            Certifications
+        </h2>
+
+        <p class="mt-3 text-text-secondary">
+            Professional certifications and digital badges earned throughout my learning journey.
+        </p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+
+        <!-- AWS -->
+        <div class="glass-panel rounded-3xl overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition duration-300">
+
+            <div class="bg-gradient-to-r from-orange-500 to-yellow-400 p-6 text-white text-center">
+                <i class="fa-brands fa-aws text-5xl mb-3"></i>
+                <h3 class="text-xl font-bold">
+                    AWS Academy Graduate
+                </h3>
+                <p class="text-sm opacity-90">
+                    Cloud Architecting
+                </p>
+            </div>
+
+            <div class="p-6">
+
+                <span class="inline-block px-3 py-1 rounded-full bg-orange-100 text-orange-700 text-xs font-semibold">
+                    Cloud Computing
+                </span>
+
+                <p class="mt-4 text-text-secondary leading-relaxed">
+                    Demonstrates knowledge of cloud architecture, AWS core services,
+                    networking, security, and best practices for designing scalable cloud solutions.
+                </p>
+
+                <a href="https://www.credly.com/badges/ca12833c-bb35-4092-ae5d-74c9879d9e71/public_url"
+                   target="_blank"
+                   class="mt-6 inline-flex items-center gap-2 text-primary font-semibold hover:underline">
+
+                    View Credential
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- CyberOps -->
+        <div class="glass-panel rounded-3xl overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition duration-300">
+
+            <div class="bg-gradient-to-r from-blue-600 to-cyan-500 p-6 text-white text-center">
+                <i class="fa-solid fa-shield-halved text-5xl mb-3"></i>
+
+                <h3 class="text-xl font-bold">
+                    CyberOps Associate
+                </h3>
+
+                <p class="text-sm opacity-90">
+                    Cisco Networking Academy
+                </p>
+
+            </div>
+
+            <div class="p-6">
+
+                <span class="inline-block px-3 py-1 rounded-full bg-blue-100 text-blue-700 text-xs font-semibold">
+                    Cyber Security
+                </span>
+
+                <p class="mt-4 text-text-secondary leading-relaxed">
+                    Covers cybersecurity operations, threat analysis, network monitoring,
+                    incident response, and security best practices.
+                </p>
+
+                <a href="https://www.credly.com/badges/4b707580-a669-4f65-b915-b4e3867719f7/public_url"
+                   target="_blank"
+                   class="mt-6 inline-flex items-center gap-2 text-primary font-semibold hover:underline">
+
+                    View Credential
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Network Defense -->
+        <div class="glass-panel rounded-3xl overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition duration-300">
+
+            <div class="bg-gradient-to-r from-emerald-500 to-green-600 p-6 text-white text-center">
+
+                <i class="fa-solid fa-network-wired text-5xl mb-3"></i>
+
+                <h3 class="text-xl font-bold">
+                    Network Defense
+                </h3>
+
+                <p class="text-sm opacity-90">
+                    Cisco Networking Academy
+                </p>
+
+            </div>
+
+            <div class="p-6">
+
+                <span class="inline-block px-3 py-1 rounded-full bg-green-100 text-green-700 text-xs font-semibold">
+                    Networking
+                </span>
+
+                <p class="mt-4 text-text-secondary leading-relaxed">
+                    Validates skills in network protection, secure infrastructure,
+                    defense strategies, and identifying cyber threats.
+                </p>
+
+                <a href="https://www.credly.com/badges/30ed0432-77e1-430e-88d1-e49aa206d136/public_url"
+                   target="_blank"
+                   class="mt-6 inline-flex items-center gap-2 text-primary font-semibold hover:underline">
+
+                    View Credential
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
 </section>
-</main>
 <!-- BottomNavBar (Mobile) -->
 <nav class="lg:hidden fixed bottom-4 left-1/2 -translate-x-1/2 w-[92%] rounded-full backdrop-blur-xl bg-surface-glass border border-outline-variant/20 shadow-md z-50">
 <ul class="flex justify-around items-center px-4 py-2">
@@ -598,10 +830,48 @@
 <!-- Footer -->
 <footer class="w-full py-12 px-gutter flex flex-col items-center gap-4 text-center bg-surface-container-low mt-24 pb-32 md:pb-12">
 <!-- <div class="font-display-name text-body-lg font-bold text-primary">Jona Ruben Manalu</div> -->
-<div class="flex gap-6">
-<a class="text-on-surface-variant hover:text-primary transition-colors font-metadata text-metadata" href="https://github.com/JonaRubenManalu" rel="noopener noreferrer" target="_blank">GitHub</a>
-<a class="text-on-surface-variant hover:text-primary transition-colors font-metadata text-metadata" href="https://linkedin.com/in/jona-ruben-manalu" rel="noopener noreferrer" target="_blank">LinkedIn</a>
-<a class="text-on-surface-variant hover:text-primary transition-colors font-metadata text-metadata" href="https://wa.me/6281298198800" rel="noopener noreferrer" target="_blank">WhatsApp</a>
+<div class="flex flex-wrap justify-center gap-4">
+
+    <!-- GitHub Personal -->
+    <a href="https://github.com/Joonben"
+       target="_blank"
+       class="flex items-center gap-2 px-5 py-3 rounded-xl bg-surface border border-border-subtle hover:shadow-lg hover:-translate-y-1 transition-all">
+        <i class="fa-brands fa-github text-2xl"></i>
+        <span>GitHub Personal</span>
+    </a>
+
+    <!-- GitHub Organization -->
+    <a href="https://github.com/JonaRubenManalu"
+       target="_blank"
+       class="flex items-center gap-2 px-5 py-3 rounded-xl bg-surface border border-border-subtle hover:shadow-lg hover:-translate-y-1 transition-all">
+        <i class="fa-brands fa-github text-2xl"></i>
+        <span>GitHub Organization</span>
+    </a>
+
+    <!-- LinkedIn -->
+    <a href="https://linkedin.com/in/jona-ruben-manalu"
+       target="_blank"
+       class="flex items-center gap-2 px-5 py-3 rounded-xl bg-surface border border-border-subtle hover:shadow-lg hover:-translate-y-1 transition-all">
+        <i class="fa-brands fa-linkedin text-2xl text-blue-600"></i>
+        <span>LinkedIn</span>
+    </a>
+
+    <!-- Instagram -->
+    <a href="https://www.instagram.com/jonben__/"
+       target="_blank"
+       class="flex items-center gap-2 px-5 py-3 rounded-xl bg-surface border border-border-subtle hover:shadow-lg hover:-translate-y-1 transition-all">
+        <i class="fa-brands fa-instagram text-2xl text-pink-500"></i>
+        <span>Instagram</span>
+    </a>
+
+    <!-- WhatsApp -->
+    <a href="https://wa.me/6281298198800"
+       target="_blank"
+       class="flex items-center gap-2 px-5 py-3 rounded-xl bg-surface border border-border-subtle hover:shadow-lg hover:-translate-y-1 transition-all">
+        <i class="fa-brands fa-whatsapp text-2xl text-green-500"></i>
+        <span>WhatsApp</span>
+    </a>
+
 </div>
 <p class="font-metadata text-metadata text-text-secondary mt-4">© 2026 Jona Ruben Manalu</p>
 </footer>
