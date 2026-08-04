@@ -7,6 +7,7 @@
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Montserrat:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
 <script id="tailwind-config">
         tailwind.config = {
             darkMode: "class",
@@ -214,7 +215,7 @@
 <h2 class="font-headline-section text-headline-section text-primary section-marker inline-block px-4 py-2 bg-surface-glass rounded-lg">About Me</h2>
 </div>
 <div class="md:col-span-8 space-y-6 z-10">
-<p class="font-body-lg text-body-lg text-text-secondary leading-relaxed glass-panel p-6 rounded-2xl">
+<p class="font-body-lg text-body-lg text-text-secondary leading-relaxed glass-panel p-6 rounded-2xl text-justify">
                     Mahasiswa Informatika yang masih dalam tahap awal belajar (network beginner) dengan minat besar pada network engineering dan backend development. Sudah memahami dasar-dasar arsitektur client-server, protokol komunikasi jaringan (TCP/IP, HTTP, DNS), serta prinsip keamanan jaringan, dan terus melatih kemampuan ini melalui praktik langsung membimbing praktikum. Berkomitmen untuk terus belajar secara mandiri maupun lewat proyek nyata, termasuk memperluas wawasan pada system design dan cloud computing, agar terus berkembang mengikuti perkembangan teknologi.
                 </p>
 <div class="flex flex-wrap gap-2">
@@ -410,15 +411,117 @@
 <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
 <!-- Tech Skills -->
 <div class="md:col-span-2 glass-panel p-8 rounded-3xl flex flex-col justify-center">
-<h3 class="font-headline-card text-headline-card text-text-primary mb-6">Software Skills</h3>
-<div class="flex flex-wrap gap-4">
-<div class="w-16 h-16 bg-surface rounded-xl flex items-center justify-center shadow-sm border border-border-subtle"><span class="font-bold text-xl">Py</span></div>
-<div class="w-16 h-16 bg-surface rounded-xl flex items-center justify-center shadow-sm border border-border-subtle"><span class="font-bold text-xl">JS</span></div>
-<div class="w-16 h-16 bg-surface rounded-xl flex items-center justify-center shadow-sm border border-border-subtle"><span class="font-bold text-xl">H5</span></div>
-<div class="w-16 h-16 bg-surface rounded-xl flex items-center justify-center shadow-sm border border-border-subtle"><span class="font-bold text-xl">C3</span></div>
-<div class="w-16 h-16 bg-surface rounded-xl flex items-center justify-center shadow-sm border border-border-subtle"><span class="font-bold text-xl">SQL</span></div>
-<div class="w-16 h-16 bg-surface rounded-xl flex items-center justify-center shadow-sm border border-border-subtle"><span class="font-bold text-xl">Lin</span></div>
-</div>
+    <h3 class="font-headline-card text-headline-card text-text-primary mb-6">
+        Software Skills
+    </h3>
+
+    <div class="grid grid-cols-3 md:grid-cols-6 gap-5">
+
+        <!-- Python -->
+        <div class="flex flex-col items-center group">
+            <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center shadow-md hover:shadow-xl hover:-translate-y-2 transition duration-300">
+                <i class="devicon-python-plain colored text-4xl"></i>
+            </div>
+            <span class="mt-2 text-sm text-gray-600">Python</span>
+        </div>
+
+        <!-- Java -->
+        <!-- <div class="flex flex-col items-center group">
+            <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center shadow-md hover:shadow-xl hover:-translate-y-2 transition duration-300">
+                <i class="devicon-java-plain colored text-4xl"></i>
+            </div>
+            <span class="mt-2 text-sm text-gray-600">Java</span>
+        </div> -->
+
+        <!-- JavaScript -->
+        <div class="flex flex-col items-center group">
+            <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center shadow-md hover:shadow-xl hover:-translate-y-2 transition duration-300">
+                <i class="devicon-javascript-plain colored text-4xl"></i>
+            </div>
+            <span class="mt-2 text-sm text-gray-600">JavaScript</span>
+        </div>
+
+        <!-- HTML -->
+        <div class="flex flex-col items-center group">
+            <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center shadow-md hover:shadow-xl hover:-translate-y-2 transition duration-300">
+                <i class="devicon-html5-plain colored text-4xl"></i>
+            </div>
+            <span class="mt-2 text-sm text-gray-600">HTML5</span>
+        </div>
+
+        <!-- CSS -->
+        <div class="flex flex-col items-center group">
+            <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center shadow-md hover:shadow-xl hover:-translate-y-2 transition duration-300">
+                <i class="devicon-css3-plain colored text-4xl"></i>
+            </div>
+            <span class="mt-2 text-sm text-gray-600">CSS3</span>
+        </div>
+
+        <!-- PHP -->
+        <div class="flex flex-col items-center group">
+            <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center shadow-md hover:shadow-xl hover:-translate-y-2 transition duration-300">
+                <i class="devicon-php-plain colored text-4xl"></i>
+            </div>
+            <span class="mt-2 text-sm text-gray-600">PHP</span>
+        </div>
+
+        <!-- MariaDB -->
+        <div class="flex flex-col items-center group">
+            <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center shadow-md hover:shadow-xl hover:-translate-y-2 transition duration-300">
+                <i class="devicon-mariadb-plain colored text-4xl"></i>
+            </div>
+            <span class="mt-2 text-sm text-gray-600">MariaDB</span>
+        </div>
+
+        <!-- MySQL -->
+        <div class="flex flex-col items-center group">
+            <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center shadow-md hover:shadow-xl hover:-translate-y-2 transition duration-300">
+                <i class="devicon-mysql-plain colored text-4xl"></i>
+            </div>
+            <span class="mt-2 text-sm text-gray-600">MySQL</span>
+        </div>
+
+        <!-- PostgreSQL -->
+        <!-- <div class="flex flex-col items-center group">
+            <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center shadow-md hover:shadow-xl hover:-translate-y-2 transition duration-300">
+                <i class="devicon-postgresql-plain colored text-4xl"></i>
+            </div>
+            <span class="mt-2 text-sm text-gray-600">PostgreSQL</span>
+        </div> -->
+
+        <!-- Linux -->
+        <div class="flex flex-col items-center group">
+            <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center shadow-md hover:shadow-xl hover:-translate-y-2 transition duration-300">
+                <i class="devicon-linux-plain text-4xl"></i>
+            </div>
+            <span class="mt-2 text-sm text-gray-600">Linux</span>
+        </div>
+
+        <!-- Git -->
+        <!-- <div class="flex flex-col items-center group">
+            <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center shadow-md hover:shadow-xl hover:-translate-y-2 transition duration-300">
+                <i class="devicon-git-plain colored text-4xl"></i>
+            </div>
+            <span class="mt-2 text-sm text-gray-600">Git</span>
+        </div> -->
+
+        <!-- GitHub -->
+        <!-- <div class="flex flex-col items-center group">
+            <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center shadow-md hover:shadow-xl hover:-translate-y-2 transition duration-300">
+                <i class="devicon-github-original text-4xl"></i>
+            </div>
+            <span class="mt-2 text-sm text-gray-600">GitHub</span>
+        </div> -->
+
+        <!-- AWS -->
+        <!-- <div class="flex flex-col items-center group">
+            <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center shadow-md hover:shadow-xl hover:-translate-y-2 transition duration-300">
+                <i class="devicon-aws-original colored text-4xl"></i>
+            </div>
+            <span class="mt-2 text-sm text-gray-600">AWS</span>
+        </div> -->
+
+    </div>
 </div>
 <!-- Soft Skills -->
 <div class="glass-panel p-8 rounded-3xl bg-secondary-container/30">
