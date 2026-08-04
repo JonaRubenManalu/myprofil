@@ -1,415 +1,505 @@
 <!DOCTYPE html>
-<html class="scroll-smooth" lang="id">
-<head>
+
+<html lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Jona Ruben Manalu | Informatics Student &amp; Network Enthusiast</title>
+<title>Jona Ruben Manalu - Portfolio</title>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
-<style>
-    .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
-    .reveal { opacity: 0; transform: translateY(20px); transition: all 0.6s ease-out; }
-    .reveal.active { opacity: 1; transform: translateY(0); }
-    .blue-glow { box-shadow: 0 0 60px 10px rgba(37, 99, 235, 0.15); }
-    @keyframes float { 0% { transform: translateY(0px); } 50% { transform: translateY(-10px); } 100% { transform: translateY(0px); } }
-    .animate-float { animation: float 4s ease-in-out infinite; }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Montserrat:wght@600;700&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
-    tailwind.config = {
-      darkMode: "class",
-      theme: {
-        extend: {
-          colors: {
-            primary: "#004ac6",
-            "primary-container": "#2563eb",
-            "on-primary": "#ffffff",
-            secondary: "#0058be",
-            "secondary-container": "#2170e4",
-            background: "#faf8ff",
-            "on-background": "#131b2e",
-            "on-surface": "#131b2e",
-            "on-surface-variant": "#434655",
-            "surface-bright": "#faf8ff",
-            "surface-container-lowest": "#ffffff",
-            "surface-container-low": "#f2f3ff",
-            "surface-container": "#eaedff",
-            "outline-variant": "#c3c6d7"
-          },
-          borderRadius: { DEFAULT: "16px", lg: "16px", xl: "24px", full: "9999px" },
-          spacing: {
-            "container-max": "1280px",
-            "stack-sm": "8px",
-            "section-gap-desktop": "160px",
-            "stack-md": "16px",
-            "gutter": "24px",
-            "margin-mobile": "20px",
-            "section-gap-mobile": "80px",
-            "stack-lg": "32px"
-          },
-          fontFamily: { display: ["Inter", "sans-serif"], body: ["Inter", "sans-serif"] },
-          fontSize: {
-            "display-lg": ["64px", { lineHeight: "1.1", letterSpacing: "-0.03em", fontWeight: "800" }],
-            "display-lg-mobile": ["38px", { lineHeight: "1.2", letterSpacing: "-0.02em", fontWeight: "800" }],
-            "headline-lg": ["44px", { lineHeight: "1.2", letterSpacing: "-0.02em", fontWeight: "700" }],
-            "headline-md": ["28px", { lineHeight: "1.3", fontWeight: "600" }],
-            "body-lg": ["18px", { lineHeight: "1.6", fontWeight: "400" }],
-            "body-md": ["16px", { lineHeight: "1.6", fontWeight: "400" }],
-            "label-md": ["14px", { lineHeight: "1", letterSpacing: "0.05em", fontWeight: "600" }]
-          }
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface-variant": "#424752",
+                        "inverse-surface": "#2e3037",
+                        "outline-variant": "#c2c6d4",
+                        "on-tertiary-fixed": "#351000",
+                        "on-primary-fixed": "#001a40",
+                        "secondary-fixed-dim": "#b9c8d8",
+                        "primary-fixed-dim": "#acc7ff",
+                        "tertiary": "#722b00",
+                        "on-error": "#ffffff",
+                        "text-primary": "#0A0A0A",
+                        "secondary-container": "#d5e4f4",
+                        "error-container": "#ffdad6",
+                        "surface": "#f9f9ff",
+                        "on-background": "#191c21",
+                        "surface-container-highest": "#e1e2ea",
+                        "on-primary-container": "#bbd0ff",
+                        "inverse-on-surface": "#f0f0f9",
+                        "surface-container": "#ededf6",
+                        "surface-tint": "#115cb9",
+                        "primary": "#003f87",
+                        "surface-bright": "#f9f9ff",
+                        "outline": "#727784",
+                        "tertiary-fixed": "#ffdbcc",
+                        "surface-variant": "#e1e2ea",
+                        "tertiary-container": "#983c00",
+                        "inverse-primary": "#acc7ff",
+                        "on-error-container": "#93000a",
+                        "error": "#ba1a1a",
+                        "border-subtle": "#E5E7EB",
+                        "secondary-fixed": "#d5e4f4",
+                        "surface-dim": "#d9d9e2",
+                        "on-tertiary": "#ffffff",
+                        "on-surface": "#191c21",
+                        "background": "#f9f9ff",
+                        "on-tertiary-container": "#ffc2a7",
+                        "on-secondary": "#ffffff",
+                        "primary-container": "#0056b3",
+                        "surface-container-high": "#e7e8f0",
+                        "on-primary": "#ffffff",
+                        "github-orange": "#F05032",
+                        "on-secondary-container": "#586673",
+                        "secondary": "#52606d",
+                        "surface-glass": "rgba(255, 255, 255, 0.7)",
+                        "tertiary-fixed-dim": "#ffb694",
+                        "on-primary-fixed-variant": "#004491",
+                        "surface-container-low": "#f2f3fc",
+                        "primary-fixed": "#d7e2ff",
+                        "text-secondary": "#4B5563",
+                        "on-secondary-fixed-variant": "#3a4855",
+                        "on-secondary-fixed": "#0e1d28",
+                        "on-tertiary-fixed-variant": "#7b2f00"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "section-gap": "80px",
+                        "gutter": "24px",
+                        "unit": "8px",
+                        "container-max": "1140px",
+                        "card-padding": "32px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["Inter"],
+                        "display-name": ["Montserrat"],
+                        "metadata": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "headline-section": ["Montserrat"],
+                        "body-lg": ["Inter"],
+                        "headline-card": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["12px", { "lineHeight": "16px", "fontWeight": "700" }],
+                        "display-name": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "metadata": ["13px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "headline-section": ["24px", { "lineHeight": "32px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-lg": ["16px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-card": ["18px", { "lineHeight": "24px", "fontWeight": "600" }]
+                    }
+                }
+            }
         }
-      }
-    }
-</script>
+    </script>
+<style>
+        body { scroll-behavior: smooth; }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.65);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+        .section-marker {
+            position: relative;
+            display: inline-block;
+        }
+        .section-marker::before {
+            content: '';
+            position: absolute;
+            top: -4px;
+            left: -8px;
+            right: -8px;
+            bottom: -4px;
+            border: 1px dashed var(--tw-colors-primary);
+            pointer-events: none;
+        }
+        .section-marker::after {
+            content: '';
+            position: absolute;
+            top: -6px; left: -10px; width: 4px; height: 4px; background: var(--tw-colors-primary);
+        }
+    </style>
 </head>
-<body class="bg-background text-on-surface font-body overflow-x-hidden">
-
-<!-- ============================================================
-     TOP APP BAR
-============================================================ -->
-<header class="fixed top-0 w-full z-50 bg-surface-bright/80 backdrop-blur-md shadow-[0_8px_32px_rgba(37,99,235,0.08)]">
-<nav class="max-w-container-max mx-auto px-gutter flex justify-between items-center h-20">
-<div class="font-display text-headline-md font-bold text-on-surface">Jona Ruben Manalu</div>
-<div class="hidden md:flex gap-stack-lg items-center">
-<a class="text-label-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors duration-200" href="#about">About</a>
-<a class="text-label-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors duration-200" href="#experience">Experience</a>
-<a class="text-label-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors duration-200" href="#skills">Skills</a>
-<a class="text-label-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors duration-200" href="#work">Projects</a>
-<!-- TODO: ganti href di bawah dengan link CV/resume PDF kamu -->
-<a class="bg-primary text-on-primary px-6 py-2 rounded-full text-label-md hover:scale-105 transition-transform duration-200" href="#" id="resume-link">Resume</a>
+<body class="bg-surface text-text-primary antialiased pt-16 pb-24 lg:pb-0">
+<!-- TopAppBar (Web) -->
+<header class="hidden lg:flex justify-between items-center w-full px-gutter h-16 z-50 docked full-width top-0 sticky backdrop-blur-md bg-surface-glass border-b border-outline-variant/30">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-3xl text-primary">account_circle</span>
+<span class="font-display-name text-body-lg font-bold text-primary whitespace-nowrap">Jona Ruben Manalu</span>
 </div>
-<button class="md:hidden text-primary p-2" id="mobile-menu-btn">
-<span class="material-symbols-outlined" style="font-size: 32px;">menu</span>
-</button>
+<nav class="flex gap-6">
+<a class="text-primary font-semibold hover:text-primary transition-colors duration-200 opacity-80" href="#home">Home</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="#about">About</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="#work">Work</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="#projects">Projects</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="#skills">Skills</a>
 </nav>
-<!-- Mobile menu -->
-<div class="hidden md:hidden flex-col bg-surface-bright px-gutter pb-stack-md gap-stack-sm" id="mobile-menu">
-<a class="py-2 text-on-surface-variant hover:text-primary" href="#about">About</a>
-<a class="py-2 text-on-surface-variant hover:text-primary" href="#experience">Experience</a>
-<a class="py-2 text-on-surface-variant hover:text-primary" href="#skills">Skills</a>
-<a class="py-2 text-on-surface-variant hover:text-primary" href="#work">Projects</a>
+<div class="flex items-center gap-3">
+<a aria-label="LinkedIn" class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="https://linkedin.com/in/jona-ruben-manalu" rel="noopener noreferrer" target="_blank">
+<svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"></path></svg>
+</a>
+<a aria-label="GitHub" class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="https://github.com/JonaRubenManalu" rel="noopener noreferrer" target="_blank">
+<svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.8 1.19 1.83 1.19 3.09 0 4.43-2.7 5.4-5.27 5.69.42.36.78 1.07.78 2.17 0 1.56-.02 2.82-.02 3.2 0 .31.21.66.8.55A10.53 10.53 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5z"></path></svg>
+</a>
+<a aria-label="GitHub (secondary)" class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="https://github.com/Joonben" rel="noopener noreferrer" target="_blank">
+<svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.8 1.19 1.83 1.19 3.09 0 4.43-2.7 5.4-5.27 5.69.42.36.78 1.07.78 2.17 0 1.56-.02 2.82-.02 3.2 0 .31.21.66.8.55A10.53 10.53 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5z"></path></svg>
+</a>
 </div>
 </header>
-
-<main class="pt-20">
-
-<!-- ============================================================
-     HERO
-============================================================ -->
-<section class="relative min-h-[85vh] flex flex-col items-center justify-center text-center px-gutter py-section-gap-mobile md:py-section-gap-desktop overflow-hidden">
-<div class="relative z-10 max-w-3xl flex flex-col items-center">
-<div class="relative mb-stack-lg animate-float">
-<div class="w-44 h-44 md:w-56 md:h-56 rounded-full overflow-hidden border-4 border-white blue-glow relative z-10 bg-surface-container flex items-center justify-center">
-<!-- Ganti src di bawah ini dengan foto kamu sendiri -->
-<img class="w-full h-full object-cover" alt="Foto profil Jona Ruben Manalu" src="Jona.jpeg"/>
+<main class="max-w-container-max mx-auto px-4 md:px-gutter space-y-section-gap pt-8">
+<!-- Hero Section -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center min-h-[60vh]" id="home">
+<div class="md:col-span-7 space-y-6 z-10">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary-container text-primary font-metadata text-metadata">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+                    <!-- Available for new opportunities -->
+                </div>
+<h1 class="font-display-name text-display-name text-primary leading-tight">
+                    Jona Ruben<br/>Manalu
+                </h1>
+<p class="font-body-lg text-body-lg text-text-secondary max-w-lg">
+                    Informatics Student | Network Beginner
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 pt-4">
+<a class="inline-flex items-center justify-center gap-2 px-6 py-3 bg-primary text-on-primary rounded-full font-label-caps text-label-caps hover:shadow-lg transition-all duration-300 hover:-translate-y-1" href="mailto:jonarubenmanalu@gmail.com">
+<span class="material-symbols-outlined text-[18px]">mail</span>
+                        jonarubenmanalu@gmail.com
+                    </a>
+<a class="inline-flex items-center justify-center gap-2 px-6 py-3 bg-surface-container-highest text-primary rounded-full font-label-caps text-label-caps hover:bg-surface-container-high transition-colors" href="tel:0812918198800">
+<span class="material-symbols-outlined text-[18px]">phone_iphone</span>
+                        0812-91819-8800
+                    </a>
 </div>
-<div class="absolute -inset-4 bg-primary/10 rounded-full blur-3xl -z-10"></div>
-</div>
-<span class="text-primary font-label-md uppercase tracking-widest mb-stack-sm">Informatics Student | Network Beginner</span>
-<h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface mb-stack-md">
-Jona Ruben Manalu
-</h1>
-<p class="text-body-lg text-on-surface-variant mb-stack-lg max-w-xl">
-Mahasiswa Informatika yang masih dalam tahap awal belajar (network beginner) dengan minat besar pada network engineering dan backend development. Sudah memahami dasar-dasar arsitektur client-server, protokol komunikasi jaringan (TCP/IP, HTTP, DNS), serta prinsip keamanan jaringan, dan terus melatih kemampuan ini melalui praktik langsung membimbing praktikum. Berkomitmen untuk terus belajar secara mandiri maupun lewat proyek nyata, termasuk memperluas wawasan pada system design dan cloud computing, agar terus berkembang mengikuti perkembangan teknologi.</p>
-<div class="flex flex-col sm:flex-row gap-stack-md">
-<a class="bg-primary text-on-primary px-10 py-4 rounded-full text-body-md shadow-lg shadow-primary/20 hover:scale-105 transition-transform" href="#work">Lihat Proyek Saya</a>
-<a class="bg-secondary-container/10 text-primary border-2 border-primary px-10 py-4 rounded-full text-body-md hover:bg-secondary-container/20 transition-all" href="mailto:jonarubenmanalu@gmail.com">Hubungi Saya</a>
-</div>
-</div>
-</section>
-
-<!-- ============================================================
-     ABOUT
-============================================================ -->
-<section class="reveal py-section-gap-mobile md:py-section-gap-desktop px-gutter max-w-container-max mx-auto" id="about">
-<div class="grid md:grid-cols-2 gap-stack-lg items-center">
-<div>
-<span class="text-primary font-label-md uppercase tracking-widest mb-stack-sm block">Tentang Saya</span>
-<h2 class="font-display text-headline-lg mb-stack-md">Berkembang di persimpangan jaringan dan backend.</h2>
-<p class="text-body-lg text-on-surface-variant mb-stack-lg">
-Mahasiswa Informatika yang masih dalam tahap awal belajar (network beginner) dengan minat besar pada network engineering dan backend development. Sudah memahami dasar-dasar arsitektur client-server, protokol komunikasi jaringan (TCP/IP, HTTP, DNS), serta prinsip keamanan jaringan, dan terus melatih kemampuan ini melalui praktik langsung membimbing praktikum. Berkomitmen untuk terus belajar secara mandiri maupun lewat proyek nyata, termasuk memperluas wawasan pada system design dan cloud computing, agar terus berkembang mengikuti perkembangan teknologi.
-</p>
-<!-- <div class="grid grid-cols-3 gap-stack-md">
-<div class="bg-surface-container-low p-stack-md rounded-xl text-center shadow-sm hover:shadow-md transition-shadow">
-<span class="material-symbols-outlined text-primary mb-2">history_edu</span>
-<div class="font-display text-headline-md text-primary" id="stat-years">2+</div>
-<div class="text-label-md text-on-surface-variant">Tahun Mengajar</div>
-</div> -->
-<div class="bg-surface-container-low p-stack-md rounded-xl text-center shadow-sm hover:shadow-md transition-shadow">
-<span class="material-symbols-outlined text-primary mb-2">groups</span>
-<div class="font-display text-headline-md text-primary" id="stat-users">40+</div>
-<div class="text-label-md text-on-surface-variant">Mahasiswa Dibimbing</div>
-</div>
-<div class="bg-surface-container-low p-stack-md rounded-xl text-center shadow-sm hover:shadow-md transition-shadow">
-<span class="material-symbols-outlined text-primary mb-2">check_circle</span>
-<div class="font-display text-headline-md text-primary" id="stat-projects">7+</div>
-<div class="text-label-md text-on-surface-variant">Proyek Selesai</div>
+<div class="flex items-center gap-4 pt-2">
+<a aria-label="LinkedIn" class="w-10 h-10 flex items-center justify-center rounded-full glass-panel text-primary hover:-translate-y-1 transition-transform" href="https://linkedin.com/in/jona-ruben-manalu" rel="noopener noreferrer" target="_blank">
+<svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"></path></svg>
+</a>
+<a aria-label="GitHub" class="w-10 h-10 flex items-center justify-center rounded-full glass-panel text-primary hover:-translate-y-1 transition-transform" href="https://github.com/JonaRubenManalu" rel="noopener noreferrer" target="_blank">
+<svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.8 1.19 1.83 1.19 3.09 0 4.43-2.7 5.4-5.27 5.69.42.36.78 1.07.78 2.17 0 1.56-.02 2.82-.02 3.2 0 .31.21.66.8.55A10.53 10.53 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5z"></path></svg>
+</a>
+<a aria-label="GitHub (secondary)" class="w-10 h-10 flex items-center justify-center rounded-full glass-panel text-primary hover:-translate-y-1 transition-transform" href="https://github.com/Joonben" rel="noopener noreferrer" target="_blank">
+<svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.8 1.19 1.83 1.19 3.09 0 4.43-2.7 5.4-5.27 5.69.42.36.78 1.07.78 2.17 0 1.56-.02 2.82-.02 3.2 0 .31.21.66.8.55A10.53 10.53 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5z"></path></svg>
+</a>
 </div>
 </div>
+<div class="md:col-span-5 relative flex justify-center">
+<div class="w-64 h-64 md:w-80 md:h-80 rounded-full bg-surface-container-high overflow-hidden shadow-xl border-4 border-surface-container-lowest relative">
+<img alt="Jona Ruben Manalu" class="w-full h-full object-cover" src="Jona.jpeg"/>
 </div>
-<div class="relative flex justify-center">
-<div class="w-full aspect-square bg-gradient-to-tr from-primary/20 to-secondary/10 rounded-3xl p-stack-lg flex items-center justify-center relative overflow-hidden">
-<span class="material-symbols-outlined text-primary" style="font-size: 140px;">dns</span>
+<div class="absolute -bottom-4 -right-4 glass-panel p-4 rounded-xl shadow-lg flex items-center gap-3 animate-[bounce_3s_infinite]">
+<div class="w-12 h-12 rounded-full border-4 border-primary flex items-center justify-center">
+<span class="font-headline-card text-headline-card font-bold text-primary">3.41</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-caps text-[10px] text-text-secondary uppercase">Current GPA</span>
+<span class="font-metadata text-metadata font-bold">Informatics</span>
 </div>
 </div>
 </div>
 </section>
-
-<!-- ============================================================
-     EXPERIENCE & EDUCATION
-============================================================ -->
-<section class="reveal py-section-gap-mobile md:py-section-gap-desktop px-gutter max-w-container-max mx-auto" id="experience">
-<div class="mb-stack-lg">
-<span class="text-primary font-label-md uppercase tracking-widest mb-stack-sm block">Perjalanan</span>
-<h2 class="font-display text-headline-lg">Pendidikan &amp; Pengalaman</h2>
+<!-- About Me Section -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-8 bg-surface-container p-8 md:p-12 rounded-3xl relative overflow-hidden" id="about">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary-fixed rounded-full blur-3xl opacity-50 -translate-y-1/2 translate-x-1/3"></div>
+<div class="md:col-span-4 z-10">
+<h2 class="font-headline-section text-headline-section text-primary section-marker inline-block px-4 py-2 bg-surface-glass rounded-lg">About Me</h2>
 </div>
-<div class="grid md:grid-cols-2 gap-stack-lg">
+<div class="md:col-span-8 space-y-6 z-10">
+<p class="font-body-lg text-body-lg text-text-secondary leading-relaxed glass-panel p-6 rounded-2xl">
+                    Mahasiswa Informatika yang masih dalam tahap awal belajar (network beginner) dengan minat besar pada network engineering dan backend development. Sudah memahami dasar-dasar arsitektur client-server, protokol komunikasi jaringan (TCP/IP, HTTP, DNS), serta prinsip keamanan jaringan, dan terus melatih kemampuan ini melalui praktik langsung membimbing praktikum. Berkomitmen untuk terus belajar secara mandiri maupun lewat proyek nyata, termasuk memperluas wawasan pada system design dan cloud computing, agar terus berkembang mengikuti perkembangan teknologi.
+                </p>
+<div class="flex flex-wrap gap-2">
+<span class="px-4 py-2 bg-github-orange text-white rounded-full font-metadata text-metadata shadow-sm flex items-center gap-2"><span class="material-symbols-outlined text-[16px]">lan</span> Network Engineering</span>
+<span class="px-4 py-2 bg-secondary text-white rounded-full font-metadata text-metadata shadow-sm flex items-center gap-2"><span class="material-symbols-outlined text-[16px]">dns</span> Backend Development</span>
+<span class="px-4 py-2 bg-secondary-fixed text-primary rounded-full font-metadata text-metadata shadow-sm flex items-center gap-2"><span class="material-symbols-outlined text-[16px]">account_tree</span> System Design</span>
+<span class="px-4 py-2 bg-[#a855f7] text-white rounded-full font-metadata text-metadata shadow-sm flex items-center gap-2"><span class="material-symbols-outlined text-[16px]">cloud</span> Cloud Computing</span>
+</div>
+</div>
+</section>
+<!-- Education & Experience (Split Layout) -->
+<section class="space-y-16" id="work">
 <!-- Education -->
-<div class="bg-surface-container-low rounded-3xl p-stack-lg shadow-sm">
-<div class="flex items-center gap-stack-sm mb-stack-md">
-<span class="material-symbols-outlined text-primary">school</span>
-<h3 class="font-display text-headline-md">Pendidikan</h3>
+<div>
+<h2 class="font-headline-section text-headline-section text-primary section-marker inline-block px-4 py-2 mb-12 text-center w-full">Pendidikan</h2>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 group">
+<div class="md:col-span-3 font-metadata text-metadata text-text-secondary pt-1">
+                        Aug 2023 - Present
+                    </div>
+<div class="md:col-span-9 relative pl-6 md:pl-0 border-l-2 md:border-l-0 border-primary-fixed pb-8">
+<div class="absolute left-[-9px] md:hidden top-2 w-4 h-4 rounded-full bg-primary border-4 border-surface"></div>
+<div class="glass-panel p-6 rounded-2xl group-hover:shadow-lg transition-shadow duration-300">
+<h3 class="font-headline-card text-headline-card text-text-primary">Universitas Kristen Duta Wacana</h3>
+<p class="font-body-sm text-body-sm text-text-secondary mt-1">Bachelor's Degree in Informatics</p>
+<p class="font-body-sm text-body-sm text-text-secondary mt-2">Fokus mendalam pada network &amp; backend development.</p>
+<div class="mt-4 inline-block px-3 py-1 bg-primary-fixed text-primary rounded font-metadata text-metadata font-bold">
+                                GPA 3.41/4.00
+                            </div>
 </div>
-<div class="border-l-2 border-primary/30 pl-stack-md">
-<div class="text-label-md text-primary mb-1">Aug 2023 - Present</div>
-<div class="font-display font-bold text-on-surface mb-1">Bachelor Degree - Informatics</div>
-<div class="text-body-md text-on-surface-variant mb-2">Universitas Kristen Duta Wacana</div>
-<ul class="list-disc list-inside text-body-md text-on-surface-variant space-y-1">
-<li>IPK saat ini 3.41/4.00</li>
-<li>Fokus mendalam pada network &amp; backend development</li>
+</div>
+</div>
+</div>
+<!-- Experience -->
+<div>
+<h2 class="font-headline-section text-headline-section text-primary section-marker inline-block px-4 py-2 mb-12 text-center w-full">Pengalaman</h2>
+<div class="space-y-6">
+<!-- Exp 1 -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 group">
+<div class="md:col-span-3 font-metadata text-metadata text-text-secondary pt-1">
+                            Sep 2025 - Present
+                        </div>
+<div class="md:col-span-9 relative pl-6 md:pl-0 border-l-2 md:border-l-0 border-primary-fixed pb-8">
+<div class="absolute left-[-9px] md:hidden top-2 w-4 h-4 rounded-full bg-primary border-4 border-surface"></div>
+<div class="glass-panel p-6 rounded-2xl group-hover:shadow-lg transition-shadow duration-300">
+<h3 class="font-headline-card text-headline-card text-text-primary">Assistant Lecturer - Networking Courses</h3>
+<p class="font-body-sm text-body-sm text-text-secondary mt-1 mb-3">Universitas Kristen Duta Wacana · Part Time</p>
+<ul class="list-disc list-inside font-body-sm text-body-sm text-text-secondary space-y-1">
+<li>Mendampingi sekitar 40 mahasiswa kelas praktikum Computer Networking, LAN Infrastructure, dan Enterprise Network.</li>
+<li>Membimbing mahasiswa dalam konfigurasi OSPF, NAT, VPN/VPN-EOIP, desain jaringan, dan virtualisasi, serta penerapan ACL untuk filtering trafik, simulasi firewall, dan QoS guna mengoptimalkan keamanan dan performa jaringan skala enterprise.</li>
+<li>Memberikan tugas mingguan untuk melatih dan mengasah kemampuan mahasiswa.</li>
 </ul>
 </div>
+</div>
+</div>
+<!-- Exp 2 -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 group">
+<div class="md:col-span-3 font-metadata text-metadata text-text-secondary pt-1">
+                            Sep 2024 - Present
+                        </div>
+<div class="md:col-span-9 relative pl-6 md:pl-0 border-l-2 md:border-l-0 border-primary-fixed pb-8">
+<div class="absolute left-[-9px] md:hidden top-2 w-4 h-4 rounded-full bg-primary border-4 border-surface"></div>
+<div class="glass-panel p-6 rounded-2xl group-hover:shadow-lg transition-shadow duration-300">
+<h3 class="font-headline-card text-headline-card text-text-primary">Assistant Lecturer - Lab &amp; IT Support</h3>
+<p class="font-body-sm text-body-sm text-text-secondary mt-1 mb-3">Universitas Kristen Duta Wacana · Part Time</p>
+<ul class="list-disc list-inside font-body-sm text-body-sm text-text-secondary space-y-1">
+<li>Membantu dalam memperbaiki/maintenance komputer di setiap lab, baik hardware maupun software.</li>
+<li>Memeriksa konfigurasi internet di setiap lab.</li>
+<li>Membantu instalasi software yang dibutuhkan pada device mahasiswa.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Projects -->
+<section class="space-y-12" id="projects">
+<h2 class="font-headline-section text-headline-section text-primary section-marker inline-block px-4 py-2 mb-4 text-center w-full">Proyek</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Project 1 -->
+<div class="glass-panel p-6 rounded-2xl flex flex-col gap-3 hover:shadow-lg transition-shadow duration-300">
+<div class="flex items-start justify-between gap-3">
+<h3 class="font-headline-card text-headline-card text-text-primary">Website Profil Padukuhan Kalijoho</h3>
+<span class="font-metadata text-metadata text-text-secondary whitespace-nowrap">Jul 2026</span>
+</div>
+<p class="font-body-sm text-body-sm text-text-secondary">Website profil desa untuk Padukuhan Kalijoho, Argosari, Sedayu, dibangun sebagai bagian dari program KKN menggunakan HTML dan CSS murni (tanpa JavaScript), menampilkan profil wilayah dan program unggulan seperti hidroponik, KWT, gamelan, dan gotong royong dengan desain responsif.</p>
+<div class="flex flex-wrap gap-2 mt-auto pt-2">
+<span class="px-3 py-1 bg-surface-container-highest text-primary rounded-full font-metadata text-metadata">HTML</span>
+<span class="px-3 py-1 bg-surface-container-highest text-primary rounded-full font-metadata text-metadata">CSS</span>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="glass-panel p-6 rounded-2xl flex flex-col gap-3 hover:shadow-lg transition-shadow duration-300">
+<div class="flex items-start justify-between gap-3">
+<h3 class="font-headline-card text-headline-card text-text-primary">Platform Donasi (PeduliSesama)</h3>
+<span class="font-metadata text-metadata text-text-secondary whitespace-nowrap">Mei - Jun 2026</span>
+</div>
+<p class="font-body-sm text-body-sm text-text-secondary">Aplikasi web donasi berbasis PHP dan MySQL mencakup manajemen kampanye donasi, verifikasi bukti pembayaran, riwayat donasi, serta autentikasi pengguna, dengan struktur database relasional dan antarmuka responsif.</p>
+<div class="flex flex-wrap gap-2 mt-auto pt-2">
+<span class="px-3 py-1 bg-surface-container-highest text-primary rounded-full font-metadata text-metadata">PHP</span>
+<span class="px-3 py-1 bg-surface-container-highest text-primary rounded-full font-metadata text-metadata">MySQL</span>
+</div>
+</div>
+<!-- Project 3 -->
+<div class="glass-panel p-6 rounded-2xl flex flex-col gap-3 hover:shadow-lg transition-shadow duration-300">
+<div class="flex items-start justify-between gap-3">
+<h3 class="font-headline-card text-headline-card text-text-primary">Aplikasi Manajemen Transkrip Nilai Pribadi</h3>
+<span class="font-metadata text-metadata text-text-secondary whitespace-nowrap">Mei - Jun 2026</span>
+</div>
+<p class="font-body-sm text-body-sm text-text-secondary">Aplikasi desktop manajemen transkrip nilai mahasiswa dengan perhitungan otomatis IPS &amp; IPK, visualisasi tren nilai, manajemen mata kuliah (CRUD), autentikasi dengan enkripsi password SHA-256, dan penyimpanan lokal SQLite.</p>
+<div class="flex flex-wrap gap-2 mt-auto pt-2">
+<span class="px-3 py-1 bg-surface-container-highest text-primary rounded-full font-metadata text-metadata">Java</span>
+<span class="px-3 py-1 bg-surface-container-highest text-primary rounded-full font-metadata text-metadata">JavaFX</span>
+<span class="px-3 py-1 bg-surface-container-highest text-primary rounded-full font-metadata text-metadata">SQLite</span>
+</div>
+</div>
+<!-- Project 4 -->
+<div class="glass-panel p-6 rounded-2xl flex flex-col gap-3 hover:shadow-lg transition-shadow duration-300">
+<div class="flex items-start justify-between gap-3">
+<h3 class="font-headline-card text-headline-card text-text-primary">WashEasy Bot</h3>
+<span class="font-metadata text-metadata text-text-secondary whitespace-nowrap">Apr - Jun 2026</span>
+</div>
+<p class="font-body-sm text-body-sm text-text-secondary">Aplikasi desktop chatbot untuk UMKM laundry dengan fitur pemesanan layanan berbasis keyword matching serta dashboard admin CRUD. Data disimpan dengan SQLite melalui JDBC, mencakup autentikasi, riwayat pesanan, dan log percakapan.</p>
+<div class="flex flex-wrap gap-2 mt-auto pt-2">
+<span class="px-3 py-1 bg-surface-container-highest text-primary rounded-full font-metadata text-metadata">Java</span>
+<span class="px-3 py-1 bg-surface-container-highest text-primary rounded-full font-metadata text-metadata">JavaFX</span>
+<span class="px-3 py-1 bg-surface-container-highest text-primary rounded-full font-metadata text-metadata">SQLite</span>
+</div>
+</div>
+<!-- Project 5 -->
+<div class="glass-panel p-6 rounded-2xl flex flex-col gap-3 hover:shadow-lg transition-shadow duration-300">
+<div class="flex items-start justify-between gap-3">
+<h3 class="font-headline-card text-headline-card text-text-primary">Movie Recommender App</h3>
+<span class="font-metadata text-metadata text-text-secondary whitespace-nowrap">Nov - Des 2025</span>
+</div>
+<p class="font-body-sm text-body-sm text-text-secondary">Aplikasi pencarian &amp; rekomendasi film berbasis Streamlit yang terintegrasi dengan API eksternal dan Google Gemini AI untuk rekomendasi serta sinopsis otomatis, dilengkapi import/export data, riwayat pencarian, favorit, dan visualisasi Plotly.</p>
+<div class="flex flex-wrap gap-2 mt-auto pt-2">
+<span class="px-3 py-1 bg-surface-container-highest text-primary rounded-full font-metadata text-metadata">Python</span>
+<span class="px-3 py-1 bg-surface-container-highest text-primary rounded-full font-metadata text-metadata">Streamlit</span>
+<span class="px-3 py-1 bg-surface-container-highest text-primary rounded-full font-metadata text-metadata">Gemini AI</span>
+</div>
+</div>
+<!-- Project 6 -->
+<div class="glass-panel p-6 rounded-2xl flex flex-col gap-3 hover:shadow-lg transition-shadow duration-300">
+<div class="flex items-start justify-between gap-3">
+<h3 class="font-headline-card text-headline-card text-text-primary">IoT - Integrated Smart Vehicle System</h3>
+<span class="font-metadata text-metadata text-text-secondary whitespace-nowrap">Nov - Des 2025</span>
+</div>
+<p class="font-body-sm text-body-sm text-text-secondary">Prototipe mobil mini pintar berbasis IoT dengan sensor ultrasonik HC-SR04 untuk deteksi jarak real-time, motor dinamo DC untuk pergerakan otomatis, dan indikator LED, seluruhnya dipantau melalui backend MQTT (Node-RED).</p>
+<div class="flex flex-wrap gap-2 mt-auto pt-2">
+<span class="px-3 py-1 bg-surface-container-highest text-primary rounded-full font-metadata text-metadata">IoT</span>
+<span class="px-3 py-1 bg-surface-container-highest text-primary rounded-full font-metadata text-metadata">MQTT</span>
+<span class="px-3 py-1 bg-surface-container-highest text-primary rounded-full font-metadata text-metadata">Node-RED</span>
+</div>
+</div>
+<!-- Project 7 -->
+<div class="glass-panel p-6 rounded-2xl flex flex-col gap-3 hover:shadow-lg transition-shadow duration-300 md:col-span-2">
+<div class="flex items-start justify-between gap-3">
+<h3 class="font-headline-card text-headline-card text-text-primary">My Laundry - Mobile App Design</h3>
+<span class="font-metadata text-metadata text-text-secondary whitespace-nowrap">Nov - Des 2023</span>
+</div>
+<p class="font-body-sm text-body-sm text-text-secondary">Prototipe antarmuka aplikasi seluler menggunakan Figma dengan pendekatan desain minimalis dan modern, berfokus pada kemudahan navigasi, konsistensi warna, dan keterbacaan informasi, mencakup perancangan user flow utama dari beranda hingga fitur inti.</p>
+<div class="flex flex-wrap gap-2 mt-auto pt-2">
+<span class="px-3 py-1 bg-surface-container-highest text-primary rounded-full font-metadata text-metadata">Figma</span>
+<span class="px-3 py-1 bg-surface-container-highest text-primary rounded-full font-metadata text-metadata">UI/UX</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Organization Experience -->
+<section class="space-y-12" id="organization">
+<h2 class="font-headline-section text-headline-section text-primary section-marker inline-block px-4 py-2 mb-4 text-center w-full">Pengalaman Organisasi</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="glass-panel p-6 rounded-2xl">
+<div class="flex items-start justify-between gap-3 mb-2">
+<h3 class="font-headline-card text-headline-card text-text-primary">Badan Eksekutif Mahasiswa FTI</h3>
+<span class="font-metadata text-metadata text-text-secondary whitespace-nowrap">Jan 2025 - Jan 2026</span>
+</div>
+<p class="font-body-sm text-body-sm text-text-secondary">Departemen Pengembangan Sumber Daya Mahasiswa</p>
+</div>
+<div class="glass-panel p-6 rounded-2xl">
+<div class="flex items-start justify-between gap-3 mb-2">
+<h3 class="font-headline-card text-headline-card text-text-primary">Badan Perwakilan Mahasiswa FTI</h3>
+<span class="font-metadata text-metadata text-text-secondary whitespace-nowrap">Jan 2026 - Present</span>
+</div>
+<p class="font-body-sm text-body-sm text-text-secondary">Divisi Keorganisasian</p>
+</div>
+</div>
+</section>
+<!-- Skills & Certifications Bento Grid -->
+<section class="space-y-12" id="skills">
+<h2 class="font-headline-section text-headline-section text-primary section-marker inline-block px-4 py-2 text-center w-full">Skills &amp; Certifications</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Tech Skills -->
+<div class="md:col-span-2 glass-panel p-8 rounded-3xl flex flex-col justify-center">
+<h3 class="font-headline-card text-headline-card text-text-primary mb-6">Software Skills</h3>
+<div class="flex flex-wrap gap-4">
+<div class="w-16 h-16 bg-surface rounded-xl flex items-center justify-center shadow-sm border border-border-subtle"><span class="font-bold text-xl">Py</span></div>
+<div class="w-16 h-16 bg-surface rounded-xl flex items-center justify-center shadow-sm border border-border-subtle"><span class="font-bold text-xl">JS</span></div>
+<div class="w-16 h-16 bg-surface rounded-xl flex items-center justify-center shadow-sm border border-border-subtle"><span class="font-bold text-xl">H5</span></div>
+<div class="w-16 h-16 bg-surface rounded-xl flex items-center justify-center shadow-sm border border-border-subtle"><span class="font-bold text-xl">C3</span></div>
+<div class="w-16 h-16 bg-surface rounded-xl flex items-center justify-center shadow-sm border border-border-subtle"><span class="font-bold text-xl">SQL</span></div>
+<div class="w-16 h-16 bg-surface rounded-xl flex items-center justify-center shadow-sm border border-border-subtle"><span class="font-bold text-xl">Lin</span></div>
+</div>
+</div>
+<!-- Soft Skills -->
+<div class="glass-panel p-8 rounded-3xl bg-secondary-container/30">
+<h3 class="font-headline-card text-headline-card text-text-primary mb-4">Professional</h3>
+<ul class="space-y-3 font-body-sm text-body-sm text-text-secondary">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[18px]">check_circle</span> Time Management</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[18px]">check_circle</span> Problem Solving</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[18px]">check_circle</span> Teamwork</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[18px]">check_circle</span> Adaptability</li>
+</ul>
 </div>
 <!-- Certifications -->
-<div class="bg-surface-container-low rounded-3xl p-stack-lg shadow-sm">
-<div class="flex items-center gap-stack-sm mb-stack-md">
-<span class="material-symbols-outlined text-primary">workspace_premium</span>
-<h3 class="font-display text-headline-md">Sertifikasi</h3>
-</div>
-<ul class="space-y-stack-sm">
-<!-- TODO: ganti href="#" dengan link credential asli kamu -->
-<li class="flex items-start gap-2">
-<span class="material-symbols-outlined text-primary text-sm">verified</span>
-<a class="text-body-md text-on-surface-variant hover:text-primary transition-colors" href="https://www.credly.com/badges/ca12833c-bb35-4092-ae5d-74c9879d9e71/public_url" target="_blank" rel="noopener noreferrer">AWS Academy Graduate - Cloud Architecting</a>
-</li>
-<li class="flex items-start gap-2">
-<span class="material-symbols-outlined text-primary text-sm">verified</span>
-<a class="text-body-md text-on-surface-variant hover:text-primary transition-colors" href="https://www.credly.com/badges/4b707580-a669-4f65-b915-b4e3867719f7/public_url" target="_blank" rel="noopener noreferrer">CyberOps Associate</a>
-</li>
-<li class="flex items-start gap-2">
-<span class="material-symbols-outlined text-primary text-sm">verified</span>
-<a class="text-body-md text-on-surface-variant hover:text-primary transition-colors" href="https://www.credly.com/badges/30ed0432-77e1-430e-88d1-e49aa206d136/public_url" target="_blank" rel="noopener noreferrer">Network Defense</a>
-</li>
-</ul>
-</div>
-</div>
-<!-- Professional Experience -->
-<div class="bg-surface-container-low rounded-3xl p-stack-lg shadow-sm md:col-span-2">
-<div class="flex items-center gap-stack-sm mb-stack-md">
-<span class="material-symbols-outlined text-primary">work</span>
-<h3 class="font-display text-headline-md">Pengalaman Kerja</h3>
-</div>
-<div class="grid md:grid-cols-2 gap-stack-lg">
-<div class="border-l-2 border-primary/30 pl-stack-md">
-<div class="text-label-md text-primary mb-1">Sep 2025 - Present</div>
-<div class="font-display font-bold text-on-surface mb-1">Part Time - Assistant Lecturer</div>
-<div class="text-body-md text-on-surface-variant mb-2">Universitas Kristen Duta Wacana</div>
-<ul class="list-disc list-inside text-body-md text-on-surface-variant space-y-1">
-<li>Mendampingi sekitar 40 mahasiswa kelas praktikum Computer Networking, LAN Infrastructure, Enterprise Network, dan Wireless Networking</li>
-<li>Membimbing konfigurasi OSPF, NAT, VPN/VPN-EoIP, desain jaringan, virtualisasi, ACL, simulasi firewall, dan QoS</li>
-<li>Memberikan tugas mingguan untuk melatih kemampuan mahasiswa</li>
-</ul>
-</div>
-<div class="border-l-2 border-primary/30 pl-stack-md">
-<div class="text-label-md text-primary mb-1">Sep 2024 - Present</div>
-<div class="font-display font-bold text-on-surface mb-1">Part Time - Assistant Lecturer</div>
-<div class="text-body-md text-on-surface-variant mb-2">Universitas Kristen Duta Wacana</div>
-<ul class="list-disc list-inside text-body-md text-on-surface-variant space-y-1">
-<li>Membantu perbaikan/maintenance komputer di setiap lab (hardware &amp; software)</li>
-<li>Memeriksa konfigurasi internet di setiap lab</li>
-<li>Membantu instalasi software yang dibutuhkan mahasiswa</li>
-</ul>
-</div>
+<div class="md:col-span-3 glass-panel p-8 rounded-3xl border-t-4 border-primary">
+<h3 class="font-headline-card text-headline-card text-text-primary mb-6">Certifications</h3>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+<a class="p-4 bg-surface rounded-xl border border-border-subtle flex flex-col items-center text-center gap-2 hover:border-primary hover:shadow-md transition-all" href="https://www.credly.com/badges/ca12833c-bb35-4092-ae5d-74c9879d9e71/public_url" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-3xl text-primary">cloud</span>
+<span class="font-metadata text-metadata font-bold">AWS Academy Graduate - Cloud Architecting</span>
+</a>
+<a class="p-4 bg-surface rounded-xl border border-border-subtle flex flex-col items-center text-center gap-2 hover:border-primary hover:shadow-md transition-all" href="https://www.credly.com/badges/4b707580-a669-4f65-b915-b4e3867719f7/public_url" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-3xl text-primary">security</span>
+<span class="font-metadata text-metadata font-bold">CyberOps Associate</span>
+</a>
+<a class="p-4 bg-surface rounded-xl border border-border-subtle flex flex-col items-center text-center gap-2 hover:border-primary hover:shadow-md transition-all" href="https://www.credly.com/badges/30ed0432-77e1-430e-88d1-e49aa206d136/public_url" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-3xl text-primary">gpp_good</span>
+<span class="font-metadata text-metadata font-bold">Network Defense</span>
+</a>
 </div>
 </div>
 </div>
 </section>
-
-<!-- ============================================================
-     SKILLS
-============================================================ -->
-<section class="reveal py-section-gap-mobile bg-surface-container-lowest" id="skills">
-<div class="max-w-container-max mx-auto px-gutter text-center">
-<h2 class="font-display text-headline-lg mb-stack-lg">Toolkit &amp; Keahlian</h2>
-<div class="flex flex-wrap justify-center gap-stack-md max-w-4xl mx-auto" id="skills-list">
-<div class="px-6 py-3 bg-secondary-container/10 border border-secondary-container/20 rounded-full text-primary font-label-md hover:scale-110 hover:bg-secondary-container/20 transition-all cursor-default">OSPF</div>
-<div class="px-6 py-3 bg-secondary-container/10 border border-secondary-container/20 rounded-full text-primary font-label-md hover:scale-110 hover:bg-secondary-container/20 transition-all cursor-default">NAT &amp; VPN/EoIP</div>
-<div class="px-6 py-3 bg-secondary-container/10 border border-secondary-container/20 rounded-full text-primary font-label-md hover:scale-110 hover:bg-secondary-container/20 transition-all cursor-default">ACL &amp; Firewall</div>
-<div class="px-6 py-3 bg-secondary-container/10 border border-secondary-container/20 rounded-full text-primary font-label-md hover:scale-110 hover:bg-secondary-container/20 transition-all cursor-default">Wireless Networking</div>
-<div class="px-6 py-3 bg-secondary-container/10 border border-secondary-container/20 rounded-full text-primary font-label-md hover:scale-110 hover:bg-secondary-container/20 transition-all cursor-default">TCP/IP</div>
-<div class="px-6 py-3 bg-secondary-container/10 border border-secondary-container/20 rounded-full text-primary font-label-md hover:scale-110 hover:bg-secondary-container/20 transition-all cursor-default">Python</div>
-<div class="px-6 py-3 bg-secondary-container/10 border border-secondary-container/20 rounded-full text-primary font-label-md hover:scale-110 hover:bg-secondary-container/20 transition-all cursor-default">Java</div>
-<div class="px-6 py-3 bg-secondary-container/10 border border-secondary-container/20 rounded-full text-primary font-label-md hover:scale-110 hover:bg-secondary-container/20 transition-all cursor-default">JavaScript</div>
-<div class="px-6 py-3 bg-secondary-container/10 border border-secondary-container/20 rounded-full text-primary font-label-md hover:scale-110 hover:bg-secondary-container/20 transition-all cursor-default">PHP</div>
-<div class="px-6 py-3 bg-secondary-container/10 border border-secondary-container/20 rounded-full text-primary font-label-md hover:scale-110 hover:bg-secondary-container/20 transition-all cursor-default">HTML &amp; CSS</div>
-<div class="px-6 py-3 bg-secondary-container/10 border border-secondary-container/20 rounded-full text-primary font-label-md hover:scale-110 hover:bg-secondary-container/20 transition-all cursor-default">MySQL &amp; SQLite</div>
-<div class="px-6 py-3 bg-secondary-container/10 border border-secondary-container/20 rounded-full text-primary font-label-md hover:scale-110 hover:bg-secondary-container/20 transition-all cursor-default">Linux</div>
-<div class="px-6 py-3 bg-secondary-container/10 border border-secondary-container/20 rounded-full text-primary font-label-md hover:scale-110 hover:bg-secondary-container/20 transition-all cursor-default">AWS Cloud</div>
-<div class="px-6 py-3 bg-secondary-container/10 border border-secondary-container/20 rounded-full text-primary font-label-md hover:scale-110 hover:bg-secondary-container/20 transition-all cursor-default">Time Management</div>
-<div class="px-6 py-3 bg-secondary-container/10 border border-secondary-container/20 rounded-full text-primary font-label-md hover:scale-110 hover:bg-secondary-container/20 transition-all cursor-default">Problem Solving</div>
-<div class="px-6 py-3 bg-secondary-container/10 border border-secondary-container/20 rounded-full text-primary font-label-md hover:scale-110 hover:bg-secondary-container/20 transition-all cursor-default">Teamwork</div>
-<div class="px-6 py-3 bg-secondary-container/10 border border-secondary-container/20 rounded-full text-primary font-label-md hover:scale-110 hover:bg-secondary-container/20 transition-all cursor-default">Adaptability</div>
-</div>
-</div>
-</section>
-
-<!-- ============================================================
-     PROJECTS
-     CARA EDIT PALING MUDAH:
-     Cukup ubah array PROJECTS di bagian <script> paling bawah halaman ini.
-     Isi "link" dengan URL GitHub/demo proyek kamu.
-============================================================ -->
-<section class="reveal py-section-gap-mobile md:py-section-gap-desktop px-gutter max-w-container-max mx-auto" id="work">
-<div class="flex flex-col md:flex-row justify-between items-end mb-stack-lg gap-stack-md">
-<div>
-<span class="text-primary font-label-md uppercase tracking-widest mb-stack-sm block">Portofolio</span>
-<h2 class="font-display text-headline-lg">Proyek Pilihan</h2>
-</div>
-</div>
-<div class="space-y-stack-lg" id="projects-container">
-<!-- Kartu proyek akan otomatis dibuat oleh script di bawah, dari array PROJECTS -->
-</div>
-</section>
-
 </main>
-
-<!-- ============================================================
-     FOOTER
-     TODO: ganti "#" di link LinkedIn/GitHub dengan URL asli kamu
-============================================================ -->
-<footer class="bg-surface-container-lowest py-stack-lg border-t border-outline-variant/30">
-<div class="max-w-container-max mx-auto px-gutter flex flex-col md:flex-row justify-between items-center gap-stack-md">
-<div class="font-display font-bold text-primary">Jona Ruben Manalu</div>
-<div class="flex flex-wrap justify-center gap-stack-lg">
-<a class="text-on-surface-variant hover:text-primary transition-colors" href="https://linkedin.com/in/jona-ruben-manalu" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-<a class="text-on-surface-variant hover:text-primary transition-colors" href="#" target="_blank" rel="noopener noreferrer">GitHub 1</a>
-<a class="text-on-surface-variant hover:text-primary transition-colors" href="#" target="_blank" rel="noopener noreferrer">GitHub 2</a>
-<a class="text-on-surface-variant hover:text-primary transition-colors" href="mailto:jonarubenmanalu@gmail.com">jonarubenmanalu@gmail.com</a>
+<!-- BottomNavBar (Mobile) -->
+<nav class="lg:hidden fixed bottom-4 left-1/2 -translate-x-1/2 w-[92%] rounded-full backdrop-blur-xl bg-surface-glass border border-outline-variant/20 shadow-md z-50">
+<ul class="flex justify-around items-center px-4 py-2">
+<li>
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full p-2 w-12 h-12 opacity-80 transition-opacity" href="#home">
+<span class="material-symbols-outlined text-on-primary-container">home</span>
+<span class="font-label-caps text-[10px] hidden">Home</span>
+</a>
+</li>
+<li>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:bg-secondary-container/50 rounded-full transition-all" href="#about">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-caps text-[10px] hidden">About</span>
+</a>
+</li>
+<li>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:bg-secondary-container/50 rounded-full transition-all" href="#work">
+<span class="material-symbols-outlined">timeline</span>
+<span class="font-label-caps text-[10px] hidden">Work</span>
+</a>
+</li>
+<li>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:bg-secondary-container/50 rounded-full transition-all" href="#projects">
+<span class="material-symbols-outlined">deployed_code</span>
+<span class="font-label-caps text-[10px] hidden">Projects</span>
+</a>
+</li>
+<li>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:bg-secondary-container/50 rounded-full transition-all" href="#skills">
+<span class="material-symbols-outlined">terminal</span>
+<span class="font-label-caps text-[10px] hidden">Skills</span>
+</a>
+</li>
+<li>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:bg-secondary-container/50 rounded-full transition-all" href="mailto:jonarubenmanalu@gmail.com">
+<span class="material-symbols-outlined">mail</span>
+<span class="font-label-caps text-[10px] hidden">Mail</span>
+</a>
+</li>
+</ul>
+</nav>
+<!-- Footer -->
+<footer class="w-full py-12 px-gutter flex flex-col items-center gap-4 text-center bg-surface-container-low mt-24 pb-32 md:pb-12">
+<!-- <div class="font-display-name text-body-lg font-bold text-primary">Jona Ruben Manalu</div> -->
+<div class="flex gap-6">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-metadata text-metadata" href="https://github.com/JonaRubenManalu" rel="noopener noreferrer" target="_blank">GitHub</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-metadata text-metadata" href="https://linkedin.com/in/jona-ruben-manalu" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-metadata text-metadata" href="https://wa.me/6281298198800" rel="noopener noreferrer" target="_blank">WhatsApp</a>
 </div>
-<div class="text-body-md text-on-surface-variant opacity-70">© 2026 Jona Ruben Manalu.</div>
-</div>
+<p class="font-metadata text-metadata text-text-secondary mt-4">© 2026 Jona Ruben Manalu</p>
 </footer>
-
-<script>
-    // ============================================================
-    // DAFTAR PROYEK — diambil dari CV kamu.
-    // Ganti "link" pada tiap objek dengan URL GitHub/demo proyek kamu.
-    // ============================================================
-    const PROJECTS = [
-      {
-        title: "Website Profil Padukuhan Kalijoho",
-        tags: ["HTML", "CSS", "KKN"],
-        description: "Website profil desa untuk Padukuhan Kalijoho, Argosari, Sedayu, bagian dari program Kuliah Kerja Nyata (KKN). Dibangun murni dengan HTML & CSS, menampilkan profil wilayah, hidroponik, KWT, gamelan, dan gotong royong dengan desain responsif dan navigasi mobile-friendly.",
-        link: "https://joonben.github.io/Web-Padukuhan-Kalijoho", // TODO: tambahkan link repo/demo
-        icon: "web"
-      },
-      {
-        title: "Platform Donasi (PeduliSesama)",
-        tags: ["PHP", "MySQL"],
-        description: "Aplikasi web donasi berbasis PHP dan MySQL dengan fitur manajemen kampanye donasi, verifikasi bukti pembayaran, riwayat donasi, dan autentikasi pengguna. Struktur database relasional dirancang untuk mendukung alur donasi dari sisi pengguna maupun pengelola kampanye.",
-        link: "#", // TODO: tambahkan link repo/demo
-        icon: "volunteer_activism"
-      },
-      {
-        title: "WashEasy Bot",
-        tags: ["Java", "JavaFX", "SQLite"],
-        description: "Aplikasi desktop chatbot untuk UMKM laundry dengan fitur pemesanan layanan berbasis keyword matching serta dashboard admin untuk mengelola data layanan secara CRUD. Data disimpan menggunakan SQLite melalui JDBC, mencakup autentikasi pengguna dan pencatatan log percakapan.",
-        link: "#", // TODO: tambahkan link repo/demo
-        icon: "smart_toy"
-      },
-      {
-        title: "Aplikasi Manajemen Transkrip Nilai Pribadi",
-        tags: ["Java", "JavaFX", "SQLite"],
-        description: "Aplikasi desktop untuk manajemen transkrip nilai mahasiswa dengan perhitungan otomatis IPS & IPK, visualisasi tren nilai melalui grafik, serta manajemen data mata kuliah (CRUD). Autentikasi pengguna menggunakan enkripsi password SHA-256 dan penyimpanan data lokal via SQLite.",
-        link: "#", // TODO: tambahkan link repo/demo
-        icon: "school"
-      },
-      {
-        title: "IoT-Integrated Smart Vehicle System",
-        tags: ["IoT", "MQTT", "Node-RED"],
-        description: "Prototipe mobil mini pintar berbasis IoT dengan sensor ultrasonik HC-SR04 untuk deteksi jarak dan hambatan secara real-time, motor dinamo DC untuk pergerakan otomatis, serta indikator LED. Seluruh komponen dipantau dan dikendalikan melalui backend berbasis MQTT (Node-RED).",
-        link: "#", // TODO: tambahkan link repo/demo
-        icon: "sensors"
-      },
-      {
-        title: "Movie Recommender App",
-        tags: ["Python", "Streamlit", "AI"],
-        description: "Aplikasi pencarian dan rekomendasi film berbasis Python (Streamlit) yang terintegrasi dengan API eksternal dan Google Gemini AI untuk rekomendasi relevan dan sinopsis otomatis. Dilengkapi import/export data (JSON/CSV), riwayat pencarian, daftar favorit, dan visualisasi perbandingan film dengan Plotly.",
-        link: "#", // TODO: tambahkan link repo/demo
-        icon: "movie"
-      },
-      {
-        title: "My Laundry Mobile App Desain",
-        tags: ["UI/UX", "Figma"],
-        description: "Prototipe antarmuka aplikasi seluler menggunakan Figma dengan pendekatan desain minimalis dan modern yang berfokus pada kemudahan navigasi, konsistensi warna, dan keterbacaan informasi, mencakup alur pengguna dari beranda hingga fitur-fitur inti aplikasi.",
-        link: "#", // TODO: tambahkan link repo/demo
-        icon: "design_services"
-      }
-    ];
-
-    function renderProjects() {
-        const container = document.getElementById('projects-container');
-        container.innerHTML = PROJECTS.map((p, i) => `
-            <div class="group relative overflow-hidden rounded-3xl bg-surface-container-low border border-outline-variant/30 flex flex-col md:flex-row${i % 2 === 1 ? '-reverse' : ''} shadow-[0_8px_32px_rgba(37,99,235,0.04)] hover:shadow-[0_8px_32px_rgba(37,99,235,0.12)] transition-all duration-500 hover:-translate-y-2">
-                <div class="md:w-2/5 h-48 md:h-auto flex items-center justify-center bg-gradient-to-tr from-primary/10 to-secondary/5">
-                    <span class="material-symbols-outlined text-primary" style="font-size: 96px;">${p.icon || 'code'}</span>
-                </div>
-                <div class="p-stack-lg md:w-3/5 flex flex-col justify-center">
-                    <div class="flex flex-wrap gap-stack-sm mb-stack-md">
-                        ${p.tags.map(t => `<span class="px-3 py-1 bg-primary/10 text-primary text-[12px] font-bold rounded-full uppercase tracking-tighter">${t}</span>`).join('')}
-                    </div>
-                    <h3 class="font-display text-headline-md mb-stack-md">${p.title}</h3>
-                    <p class="text-body-md text-on-surface-variant mb-stack-lg">${p.description}</p>
-                    <a class="mt-auto bg-primary text-on-primary w-fit px-8 py-3 rounded-full text-label-md flex items-center gap-2" href="${p.link}" target="_blank" rel="noopener noreferrer">
-                        Lihat Proyek <span class="material-symbols-outlined text-sm">open_in_new</span>
-                    </a>
-                </div>
-            </div>
-        `).join('');
-    }
-    renderProjects();
-
-    // Mobile menu toggle
-    const menuBtn = document.getElementById('mobile-menu-btn');
-    const mobileMenu = document.getElementById('mobile-menu');
-    menuBtn.addEventListener('click', () => {
-        mobileMenu.classList.toggle('hidden');
-        mobileMenu.classList.toggle('flex');
-    });
-
-    // Reveal animation on scroll
-    const reveals = document.querySelectorAll('.reveal');
-    const revealOnScroll = () => {
-        reveals.forEach(reveal => {
-            const windowHeight = window.innerHeight;
-            const elementTop = reveal.getBoundingClientRect().top;
-            if (elementTop < windowHeight - 150) reveal.classList.add('active');
-        });
-    };
-    window.addEventListener('scroll', revealOnScroll);
-    window.addEventListener('load', revealOnScroll);
-
-    // Smooth scroll
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener('click', function (e) {
-            const target = document.querySelector(this.getAttribute('href'));
-            if (target) {
-                e.preventDefault();
-                target.scrollIntoView({ behavior: 'smooth' });
-                mobileMenu.classList.add('hidden');
-                mobileMenu.classList.remove('flex');
-            }
-        });
-    });
-</script>
-</body>
-</html>
+</body></html>
