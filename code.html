@@ -9,7 +9,6 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Montserrat:wght@600;700&amp;display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 <script id="tailwind-config">
         tailwind.config = {
             darkMode: "class",
@@ -294,60 +293,277 @@
 </div>
 </section>
 <!-- Projects -->
-<div class="glass-panel rounded-3xl overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition-all duration-300">
+<section class="space-y-12" id="projects">
+<h2 class="font-headline-section text-headline-section text-primary section-marker inline-block px-4 py-2 text-center w-full">Projects</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
 
-    <!-- Thumbnail -->
-    <img src="Kalijoho.png"
-         alt="Website Profil Padukuhan Kalijoho"
-         class="w-full h-56 object-cover">
+    <!-- Project: My Laundry Mobile App Desain -->
+    <div class="glass-panel rounded-3xl overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition-all duration-300">
 
-    <div class="p-6">
-
-        <div class="flex justify-between items-center mb-3">
-
-            <h3 class="text-xl font-bold text-text-primary">
-                Website Profil Padukuhan Kalijoho
-            </h3>
-
-            <span class="px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-semibold">
-                Jul 2026
-            </span>
-
+        <div class="bg-gradient-to-r from-pink-500 to-rose-500 p-6 text-white text-center">
+            <i class="fa-solid fa-mobile-screen-button text-5xl mb-3"></i>
+            <h3 class="text-xl font-bold">My Laundry Mobile App Desain</h3>
         </div>
 
-        <p class="text-text-secondary leading-relaxed mb-5">
-            Website profil desa yang dikembangkan selama program KKN menggunakan
-            HTML dan CSS dengan desain responsif.
-        </p>
+        <div class="p-6">
 
-        <!-- Tech -->
-        <div class="flex flex-wrap gap-2 mb-6">
+            <div class="flex justify-between items-center mb-3">
+                <span class="px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-semibold">UI/UX Design</span>
+                <span class="text-text-secondary text-xs font-semibold">Nov - Des 2023</span>
+            </div>
 
-            <span class="px-3 py-1 rounded-full bg-orange-100 text-orange-700 text-sm">HTML</span>
+            <p class="text-text-secondary leading-relaxed mb-5">
+                Merancang prototipe antarmuka aplikasi seluler menggunakan Figma dengan pendekatan
+                desain minimalis dan modern, mencakup user flow utama dari beranda hingga fitur inti.
+            </p>
 
-            <span class="px-3 py-1 rounded-full bg-blue-100 text-blue-700 text-sm">CSS</span>
+            <div class="flex flex-wrap gap-2 mb-6">
+                <span class="px-3 py-1 rounded-full bg-pink-100 text-pink-700 text-sm">Figma</span>
+                <span class="px-3 py-1 rounded-full bg-rose-100 text-rose-700 text-sm">UI/UX</span>
+            </div>
 
-        </div>
-
-        <!-- Button -->
-        <div class="flex gap-3">
-
-            <a href="LINK_DEMO"
-               target="_blank"
-               class="flex-1 text-center bg-primary text-white py-2 rounded-xl hover:bg-primary/90 transition">
-
-                <i class="fa-solid fa-globe mr-2"></i>
-                Live Demo
-
+            <a href="https://www.figma.com/file/KHiLWHxuTtVWhIdITipVQA/IMK?type=design&node-id=1%3A2&mode=design&t=wxBdSselaEyFzrUM-1"
+               target="_blank" rel="noopener noreferrer"
+               class="w-full flex items-center justify-center text-center bg-primary text-white py-2 rounded-xl hover:bg-primary/90 transition">
+                <i class="fa-brands fa-figma mr-2"></i>
+                View Design
             </a>
 
-            <a href="LINK_GITHUB"
-               target="_blank"
-               class="flex-1 text-center border border-primary text-primary py-2 rounded-xl hover:bg-primary hover:text-white transition">
+        </div>
 
+    </div>
+
+    <!-- Project: IoT-Integrated Smart Vehicle System -->
+    <div class="glass-panel rounded-3xl overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition-all duration-300">
+
+        <div class="bg-gradient-to-r from-cyan-500 to-blue-600 p-6 text-white text-center">
+            <i class="fa-solid fa-microchip text-5xl mb-3"></i>
+            <h3 class="text-xl font-bold">IoT-Integrated Smart Vehicle System</h3>
+        </div>
+
+        <div class="p-6">
+
+            <div class="flex justify-between items-center mb-3">
+                <span class="px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-semibold">IoT</span>
+                <span class="text-text-secondary text-xs font-semibold">Nov - Des 2025</span>
+            </div>
+
+            <p class="text-text-secondary leading-relaxed mb-5">
+                Mengembangkan prototipe mobil mini pintar berbasis IoT dengan sensor ultrasonik HC-SR04
+                untuk deteksi jarak, motor DC untuk pergerakan otomatis, serta backend MQTT (Node-RED)
+                untuk pemantauan dan kendali real-time.
+            </p>
+
+            <div class="flex flex-wrap gap-2 mb-6">
+                <span class="px-3 py-1 rounded-full bg-cyan-100 text-cyan-700 text-sm">IoT</span>
+                <span class="px-3 py-1 rounded-full bg-blue-100 text-blue-700 text-sm">MQTT</span>
+                <span class="px-3 py-1 rounded-full bg-indigo-100 text-indigo-700 text-sm">Node-RED</span>
+            </div>
+
+            <a href="https://drive.google.com/file/d/1I08bMVT_Os02I7OwEVPxTaWB8nuxqXBU/view?usp=drive_link"
+               target="_blank" rel="noopener noreferrer"
+               class="w-full flex items-center justify-center text-center bg-primary text-white py-2 rounded-xl hover:bg-primary/90 transition">
+                <i class="fa-solid fa-video mr-2"></i>
+                View Demo
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- Project: Movie Recommender App -->
+    <div class="glass-panel rounded-3xl overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition-all duration-300">
+
+        <div class="bg-gradient-to-r from-amber-500 to-orange-600 p-6 text-white text-center">
+            <i class="fa-solid fa-clapperboard text-5xl mb-3"></i>
+            <h3 class="text-xl font-bold">Movie Recommender App</h3>
+        </div>
+
+        <div class="p-6">
+
+            <div class="flex justify-between items-center mb-3">
+                <span class="px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-semibold">AI / Web App</span>
+                <span class="text-text-secondary text-xs font-semibold">Nov - Des 2025</span>
+            </div>
+
+            <p class="text-text-secondary leading-relaxed mb-5">
+                Aplikasi pencarian dan rekomendasi film berbasis Python (Streamlit) yang terintegrasi
+                dengan API eksternal dan Google Gemini AI, dilengkapi import/export data, riwayat
+                pencarian, daftar favorit, serta visualisasi perbandingan film dengan Plotly.
+            </p>
+
+            <div class="flex flex-wrap gap-2 mb-6">
+                <span class="px-3 py-1 rounded-full bg-amber-100 text-amber-700 text-sm">Python</span>
+                <span class="px-3 py-1 rounded-full bg-orange-100 text-orange-700 text-sm">Streamlit</span>
+                <span class="px-3 py-1 rounded-full bg-yellow-100 text-yellow-700 text-sm">Gemini AI</span>
+            </div>
+
+            <a href="https://github.com/UKDW-StrukturData/project-akhir-struktur-data-grup-b-d-mks"
+               target="_blank" rel="noopener noreferrer"
+               class="w-full flex items-center justify-center text-center border border-primary text-primary py-2 rounded-xl hover:bg-primary hover:text-white transition">
                 <i class="fa-brands fa-github mr-2"></i>
                 GitHub
+            </a>
 
+        </div>
+
+    </div>
+
+    <!-- Project: WashEasy Bot -->
+    <div class="glass-panel rounded-3xl overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition-all duration-300">
+
+        <div class="bg-gradient-to-r from-sky-500 to-indigo-500 p-6 text-white text-center">
+            <i class="fa-solid fa-comments text-5xl mb-3"></i>
+            <h3 class="text-xl font-bold">WashEasy Bot</h3>
+        </div>
+
+        <div class="p-6">
+
+            <div class="flex justify-between items-center mb-3">
+                <span class="px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-semibold">Desktop App</span>
+                <span class="text-text-secondary text-xs font-semibold">Apr - Jun 2026</span>
+            </div>
+
+            <p class="text-text-secondary leading-relaxed mb-5">
+                Aplikasi desktop chatbot untuk UMKM laundry menggunakan Java dan JavaFX, dengan fitur
+                pemesanan berbasis keyword matching, dashboard admin CRUD, autentikasi pengguna, serta
+                penyimpanan data via SQLite (JDBC).
+            </p>
+
+            <div class="flex flex-wrap gap-2 mb-6">
+                <span class="px-3 py-1 rounded-full bg-sky-100 text-sky-700 text-sm">Java</span>
+                <span class="px-3 py-1 rounded-full bg-indigo-100 text-indigo-700 text-sm">JavaFX</span>
+                <span class="px-3 py-1 rounded-full bg-blue-100 text-blue-700 text-sm">SQLite</span>
+            </div>
+
+            <a href="https://github.com/JonaRubenManalu/Project_RekayasaPerangkatLunak_Teori.git"
+               target="_blank" rel="noopener noreferrer"
+               class="w-full flex items-center justify-center text-center border border-primary text-primary py-2 rounded-xl hover:bg-primary hover:text-white transition">
+                <i class="fa-brands fa-github mr-2"></i>
+                GitHub
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- Project: Aplikasi Manajemen Transkrip Nilai Pribadi -->
+    <div class="glass-panel rounded-3xl overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition-all duration-300">
+
+        <div class="bg-gradient-to-r from-violet-500 to-purple-600 p-6 text-white text-center">
+            <i class="fa-solid fa-graduation-cap text-5xl mb-3"></i>
+            <h3 class="text-xl font-bold">Manajemen Transkrip Nilai Pribadi</h3>
+        </div>
+
+        <div class="p-6">
+
+            <div class="flex justify-between items-center mb-3">
+                <span class="px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-semibold">Desktop App</span>
+                <span class="text-text-secondary text-xs font-semibold">Mei - Jun 2026</span>
+            </div>
+
+            <p class="text-text-secondary leading-relaxed mb-5">
+                Aplikasi desktop manajemen transkrip nilai mahasiswa menggunakan Java dan JavaFX,
+                dengan perhitungan otomatis IPS/IPK, visualisasi tren nilai, manajemen mata kuliah (CRUD),
+                autentikasi dengan enkripsi SHA-256, dan penyimpanan lokal via SQLite.
+            </p>
+
+            <div class="flex flex-wrap gap-2 mb-6">
+                <span class="px-3 py-1 rounded-full bg-violet-100 text-violet-700 text-sm">Java</span>
+                <span class="px-3 py-1 rounded-full bg-purple-100 text-purple-700 text-sm">JavaFX</span>
+                <span class="px-3 py-1 rounded-full bg-blue-100 text-blue-700 text-sm">SQLite</span>
+            </div>
+
+            <a href="https://github.com/JonaRubenManalu/Transkrip_Nilai_Sendiri_.git"
+               target="_blank" rel="noopener noreferrer"
+               class="w-full flex items-center justify-center text-center border border-primary text-primary py-2 rounded-xl hover:bg-primary hover:text-white transition">
+                <i class="fa-brands fa-github mr-2"></i>
+                GitHub
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- Project: Platform Donasi (PeduliSesama) -->
+    <div class="glass-panel rounded-3xl overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition-all duration-300">
+
+        <div class="bg-gradient-to-r from-red-500 to-rose-600 p-6 text-white text-center">
+            <i class="fa-solid fa-hand-holding-heart text-5xl mb-3"></i>
+            <h3 class="text-xl font-bold">Platform Donasi (PeduliSesama)</h3>
+        </div>
+
+        <div class="p-6">
+
+            <div class="flex justify-between items-center mb-3">
+                <span class="px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-semibold">Web App</span>
+                <span class="text-text-secondary text-xs font-semibold">Mei - Jun 2026</span>
+            </div>
+
+            <p class="text-text-secondary leading-relaxed mb-5">
+                Aplikasi web donasi berbasis PHP dan MySQL, mencakup manajemen kampanye donasi, verifikasi
+                bukti pembayaran, riwayat donasi, dan autentikasi pengguna, dengan struktur database
+                relasional dan antarmuka yang responsif.
+            </p>
+
+            <div class="flex flex-wrap gap-2 mb-6">
+                <span class="px-3 py-1 rounded-full bg-red-100 text-red-700 text-sm">PHP</span>
+                <span class="px-3 py-1 rounded-full bg-rose-100 text-rose-700 text-sm">MySQL</span>
+            </div>
+
+            <a href="https://github.com/JonaRubenManalu/Praktikum_Pemograman_Web.git"
+               target="_blank" rel="noopener noreferrer"
+               class="w-full flex items-center justify-center text-center border border-primary text-primary py-2 rounded-xl hover:bg-primary hover:text-white transition">
+                <i class="fa-brands fa-github mr-2"></i>
+                GitHub
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- Project: Website Profil Padukuhan Kalijoho -->
+    <div class="glass-panel rounded-3xl overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition-all duration-300">
+
+        <!-- Thumbnail -->
+        <img src="Kalijoho.png"
+             alt="Website Profil Padukuhan Kalijoho"
+             class="w-full h-56 object-cover">
+
+        <div class="p-6">
+
+            <div class="flex justify-between items-center mb-3">
+
+                <h3 class="text-xl font-bold text-text-primary">
+                    Website Profil Padukuhan Kalijoho
+                </h3>
+
+                <span class="px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-semibold">
+                    Jul 2026
+                </span>
+
+            </div>
+
+            <p class="text-text-secondary leading-relaxed mb-5">
+                Website profil desa untuk Padukuhan Kalijoho, Argosari, Sedayu, dikembangkan selama
+                program KKN menggunakan HTML dan CSS murni, menampilkan profil wilayah dan program
+                unggulan padukuhan dengan desain responsif.
+            </p>
+
+            <!-- Tech -->
+            <div class="flex flex-wrap gap-2 mb-6">
+
+                <span class="px-3 py-1 rounded-full bg-orange-100 text-orange-700 text-sm">HTML</span>
+
+                <span class="px-3 py-1 rounded-full bg-blue-100 text-blue-700 text-sm">CSS</span>
+
+            </div>
+
+            <a href="https://joonben.github.io/Web-Padukuhan-Kalijoho/"
+               target="_blank" rel="noopener noreferrer"
+               class="w-full flex items-center justify-center text-center bg-primary text-white py-2 rounded-xl hover:bg-primary/90 transition">
+                <i class="fa-solid fa-globe mr-2"></i>
+                Live Demo
             </a>
 
         </div>
@@ -355,6 +571,7 @@
     </div>
 
 </div>
+</section>
 <!-- Organization Experience -->
 <section id="organization" class="space-y-12">
     <div class="text-center">
@@ -453,7 +670,7 @@
 <h2 class="font-headline-section text-headline-section text-primary section-marker inline-block px-4 py-2 text-center w-full">Skills &amp; Certifications</h2>
 <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
 <!-- Tech Skills -->
-<div class="md:col-span-2 glass-panel p-8 rounded-3xl flex flex-col justify-center">
+<div class="md:col-span-2 glass-panel p-8 rounded-3xl flex flex-col">
     <h3 class="font-headline-card text-headline-card text-text-primary mb-6">
         Software Skills
     </h3>
@@ -573,7 +790,7 @@
         Professional Skills
     </h3>
 
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+    <div class="grid grid-cols-1 gap-5">
 
         <!-- Time Management -->
         <div class="flex items-start gap-4 p-4 rounded-2xl bg-surface border border-border-subtle hover:border-primary hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
@@ -650,6 +867,8 @@
     </div>
 
 </div>
+</div>
+</section>
 <!-- Certifications -->
 <section id="certifications" class="space-y-12">
 
@@ -786,6 +1005,7 @@
     </div>
 
 </section>
+</main>
 <!-- BottomNavBar (Mobile) -->
 <nav class="lg:hidden fixed bottom-4 left-1/2 -translate-x-1/2 w-[92%] rounded-full backdrop-blur-xl bg-surface-glass border border-outline-variant/20 shadow-md z-50">
 <ul class="flex justify-around items-center px-4 py-2">
